@@ -1,0 +1,501 @@
+ID,First Name,Last Name,Email,Age,City,Region,Order Date,Delivery Date,Category,SKU,Quantity,Unit Price,Discount,Gross,Net,Payment,Status,Rating,Repeat Customer
+1,Rohan,Roy,rohan.roy1@example.com,49,Pune,West,2026-09-11,2026-09-15,Electronics,SKU-8993,3,140,0.0,420,420.0,Card,Returned,4,Yes
+2,Maria,Mehta,maria.mehta2@example.com,22,Mumbai,North,2026-06-12,2026-06-21,Electronics,SKU-7245,8,312,0.0,2496,2496.0,UPI,Returned,1,Yes
+3,Maria,Wang,maria.wang3@example.com,64,Delhi,West,2026-04-29,2026-05-04,Electronics,SKU-7818,18,129,0.1,2322,2089.8,Card,Shipped,3,Yes
+4,Neha,Das,neha.das4@example.com,39,Chennai,West,2026-06-05,2026-06-14,Books,SKU-1565,14,269,0.05,3766,3577.7,Net banking,Shipped,4,No
+5,Rohan,Smith,rohan.smith5@example.com,49,Chennai,North,2026-02-14,2026-02-17,Grocery,SKU-7443,18,461,0.1,8298,7468.2,Cash,Returned,1,No
+6,Aarav,Mehta,aarav.mehta6@example.com,31,Delhi,South,2026-11-28,2026-11-29,Furniture,SKU-9841,20,313,0.15,6260,5321.0,UPI,Returned,5,No
+7,Sara,Smith,sara.smith7@example.com,56,Chennai,North,2026-12-04,2026-12-11,Grocery,SKU-3117,15,475,0.1,7125,6412.5,UPI,Returned,1,No
+8,Neha,Roy,neha.roy8@example.com,43,Pune,East,2026-09-06,2026-09-07,Grocery,SKU-9849,18,112,0.15,2016,1713.6,Cash,Returned,5,Yes
+9,Ananya,Iyer,ananya.iyer9@example.com,56,Bengaluru,North,2026-02-16,2026-02-18,Electronics,SKU-1273,18,309,0.05,5562,5283.9,Net banking,Delivered,3,Yes
+10,Vikram,Patel,vikram.patel10@example.com,25,Delhi,South,2026-05-29,2026-06-03,Grocery,SKU-3754,20,104,0.1,2080,1872.0,Cash,Pending,4,No
+11,Maria,Wang,maria.wang11@example.com,42,Pune,South,2026-07-17,2026-07-22,Electronics,SKU-5152,4,22,0.1,88,79.2,UPI,Returned,1,Yes
+12,Aarav,Garcia,aarav.garcia12@example.com,53,Pune,South,2026-08-17,2026-08-26,Books,SKU-4656,5,28,0.05,140,133.0,Card,Returned,5,No
+13,John,Sharma,john.sharma13@example.com,40,Mumbai,North,2026-01-25,2026-01-30,Clothing,SKU-3592,10,74,0.05,740,703.0,Net banking,Pending,2,Yes
+14,Chen,Sharma,chen.sharma14@example.com,50,Delhi,North,2026-10-19,2026-10-26,Furniture,SKU-6684,19,429,0.05,8151,7743.45,Card,Shipped,5,No
+15,Sara,Khan,sara.khan15@example.com,53,Pune,North,2026-06-01,2026-06-07,Grocery,SKU-7591,16,63,0.15,1008,856.8,Cash,Delivered,2,Yes
+16,Neha,Roy,neha.roy16@example.com,38,Mumbai,West,2026-04-20,2026-04-29,Clothing,SKU-9754,5,183,0.15,915,777.75,Net banking,Shipped,1,Yes
+17,Priya,Iyer,priya.iyer17@example.com,42,Chennai,East,2026-05-18,2026-05-24,Clothing,SKU-6575,6,95,0.05,570,541.5,Card,Pending,2,No
+18,Rohan,Roy,rohan.roy18@example.com,23,Pune,North,2026-06-14,2026-06-21,Furniture,SKU-3048,18,404,0.0,7272,7272.0,Cash,Delivered,5,No
+19,Priya,Roy,priya.roy19@example.com,44,Bengaluru,North,2026-05-17,2026-05-25,Clothing,SKU-2765,18,124,0.0,2232,2232.0,Card,Pending,1,Yes
+20,Priya,Garcia,priya.garcia20@example.com,36,Chennai,West,2026-04-07,2026-04-10,Electronics,SKU-8387,4,432,0.0,1728,1728.0,UPI,Shipped,2,Yes
+21,John,Garcia,john.garcia21@example.com,37,Pune,East,2026-10-09,2026-10-11,Furniture,SKU-6200,18,475,0.1,8550,7695.0,Card,Delivered,1,No
+22,Sara,Smith,sara.smith22@example.com,25,Mumbai,East,2026-07-24,2026-08-03,Books,SKU-2824,15,210,0.1,3150,2835.0,Cash,Shipped,5,No
+23,Neha,Mehta,neha.mehta23@example.com,33,Delhi,East,2026-06-07,2026-06-09,Clothing,SKU-2464,6,287,0.05,1722,1635.9,Net banking,Delivered,5,No
+24,Ananya,Garcia,ananya.garcia24@example.com,41,Chennai,East,2026-04-06,2026-04-10,Clothing,SKU-2653,10,31,0.1,310,279.0,Card,Shipped,2,Yes
+25,Ananya,Garcia,ananya.garcia25@example.com,22,Mumbai,East,2026-02-08,2026-02-14,Books,SKU-8681,3,147,0.0,441,441.0,UPI,Delivered,5,No
+26,Priya,Das,priya.das26@example.com,41,Bengaluru,North,2026-03-14,2026-03-23,Grocery,SKU-5808,6,101,0.05,606,575.7,UPI,Shipped,2,Yes
+27,Neha,Roy,neha.roy27@example.com,40,Pune,South,2026-04-02,2026-04-03,Furniture,SKU-5138,18,440,0.05,7920,7524.0,Card,Returned,4,No
+28,Chen,Wang,chen.wang28@example.com,42,Delhi,East,2026-07-22,2026-07-30,Electronics,SKU-7826,18,242,0.0,4356,4356.0,Card,Delivered,3,Yes
+29,Sara,Iyer,sara.iyer29@example.com,57,Pune,South,2026-07-23,2026-08-02,Electronics,SKU-4826,5,142,0.1,710,639.0,Net banking,Delivered,2,No
+30,Chen,Wang,chen.wang30@example.com,64,Pune,South,2026-09-11,2026-09-18,Clothing,SKU-5509,8,132,0.1,1056,950.4,UPI,Delivered,1,No
+31,Rohan,Das,rohan.das31@example.com,56,Bengaluru,South,2026-06-03,2026-06-11,Grocery,SKU-2392,7,169,0.1,1183,1064.7,Card,Returned,2,Yes
+32,Vikram,Garcia,vikram.garcia32@example.com,64,Pune,East,2026-09-11,2026-09-18,Grocery,SKU-3700,7,492,0.0,3444,3444.0,Card,Delivered,3,Yes
+33,Vikram,Patel,vikram.patel33@example.com,36,Pune,West,2026-08-16,2026-08-23,Furniture,SKU-6332,5,407,0.0,2035,2035.0,Net banking,Shipped,5,No
+34,Ananya,Patel,ananya.patel34@example.com,63,Bengaluru,East,2026-03-02,2026-03-06,Books,SKU-1065,14,317,0.15,4438,3772.3,UPI,Returned,5,Yes
+35,Aarav,Roy,aarav.roy35@example.com,32,Bengaluru,South,2026-04-16,2026-04-25,Furniture,SKU-5476,8,437,0.1,3496,3146.4,Cash,Pending,4,Yes
+36,Chen,Smith,chen.smith36@example.com,57,Pune,South,2026-04-17,2026-04-22,Electronics,SKU-1395,16,225,0.0,3600,3600.0,Card,Delivered,5,No
+37,Rohan,Patel,rohan.patel37@example.com,53,Bengaluru,East,2026-08-12,2026-08-13,Electronics,SKU-8246,17,201,0.1,3417,3075.3,Net banking,Pending,3,No
+38,Neha,Roy,neha.roy38@example.com,34,Chennai,North,2026-07-15,2026-07-20,Grocery,SKU-9371,16,67,0.15,1072,911.2,UPI,Returned,5,No
+39,Vikram,Iyer,vikram.iyer39@example.com,54,Mumbai,West,2026-07-04,2026-07-14,Books,SKU-7639,15,327,0.05,4905,4659.75,Cash,Delivered,4,Yes
+40,Vikram,Sharma,vikram.sharma40@example.com,46,Bengaluru,South,2026-11-21,2026-11-23,Grocery,SKU-1165,14,379,0.05,5306,5040.7,Cash,Pending,4,No
+41,Rohan,Wang,rohan.wang41@example.com,53,Mumbai,East,2026-08-28,2026-09-06,Electronics,SKU-7923,9,258,0.05,2322,2205.9,Card,Pending,1,No
+42,Aarav,Iyer,aarav.iyer42@example.com,46,Bengaluru,East,2026-02-17,2026-02-21,Grocery,SKU-4403,17,373,0.05,6341,6023.95,UPI,Pending,3,Yes
+43,Priya,Das,priya.das43@example.com,40,Chennai,East,2026-03-28,2026-04-03,Grocery,SKU-4802,12,249,0.0,2988,2988.0,Net banking,Returned,2,No
+44,Vikram,Roy,vikram.roy44@example.com,60,Delhi,North,2026-05-13,2026-05-23,Books,SKU-6186,11,376,0.05,4136,3929.2,Net banking,Shipped,3,Yes
+45,Priya,Iyer,priya.iyer45@example.com,37,Pune,South,2026-11-07,2026-11-10,Furniture,SKU-8220,19,237,0.05,4503,4277.85,Cash,Pending,4,Yes
+46,Priya,Khan,priya.khan46@example.com,46,Bengaluru,West,2026-04-27,2026-04-29,Furniture,SKU-1736,10,44,0.0,440,440.0,Card,Delivered,2,Yes
+47,Maria,Das,maria.das47@example.com,38,Mumbai,South,2026-12-06,2026-12-08,Furniture,SKU-7548,20,236,0.1,4720,4248.0,UPI,Returned,4,No
+48,Rohan,Khan,rohan.khan48@example.com,56,Chennai,West,2026-08-25,2026-08-29,Books,SKU-5225,8,429,0.1,3432,3088.8,Cash,Returned,5,Yes
+49,Ananya,Patel,ananya.patel49@example.com,41,Pune,East,2026-09-03,2026-09-07,Books,SKU-3622,2,17,0.0,34,34.0,UPI,Delivered,1,No
+50,Rohan,Das,rohan.das50@example.com,29,Mumbai,West,2026-05-11,2026-05-16,Electronics,SKU-1581,2,299,0.15,598,508.3,Card,Shipped,1,No
+51,Priya,Garcia,priya.garcia51@example.com,61,Delhi,East,2026-09-13,2026-09-17,Books,SKU-7384,3,107,0.0,321,321.0,Cash,Pending,3,Yes
+52,Ananya,Sharma,ananya.sharma52@example.com,48,Chennai,North,2026-06-29,2026-07-05,Grocery,SKU-7760,19,488,0.05,9272,8808.4,UPI,Returned,1,No
+53,Sara,Patel,sara.patel53@example.com,24,Delhi,West,2026-03-19,2026-03-20,Electronics,SKU-2494,9,100,0.0,900,900.0,Net banking,Pending,1,No
+54,Aarav,Iyer,aarav.iyer54@example.com,29,Pune,West,2026-12-07,2026-12-08,Grocery,SKU-5423,18,26,0.15,468,397.8,Card,Pending,3,Yes
+55,Vikram,Sharma,vikram.sharma55@example.com,29,Bengaluru,West,2026-06-10,2026-06-12,Clothing,SKU-2541,13,39,0.1,507,456.3,Net banking,Shipped,5,Yes
+56,Neha,Smith,neha.smith56@example.com,51,Mumbai,South,2026-10-27,2026-11-04,Grocery,SKU-9520,17,411,0.15,6987,5938.95,Card,Pending,2,Yes
+57,Neha,Garcia,neha.garcia57@example.com,43,Delhi,North,2026-07-29,2026-07-30,Clothing,SKU-9743,17,176,0.0,2992,2992.0,Cash,Returned,3,No
+58,Neha,Mehta,neha.mehta58@example.com,28,Delhi,East,2026-09-27,2026-10-03,Clothing,SKU-2127,11,393,0.0,4323,4323.0,Net banking,Pending,4,No
+59,Neha,Garcia,neha.garcia59@example.com,24,Chennai,West,2026-03-10,2026-03-20,Clothing,SKU-5020,3,482,0.0,1446,1446.0,Cash,Pending,3,No
+60,Vikram,Wang,vikram.wang60@example.com,30,Bengaluru,South,2026-01-15,2026-01-25,Furniture,SKU-2847,20,184,0.05,3680,3496.0,UPI,Returned,5,Yes
+61,Priya,Das,priya.das61@example.com,37,Mumbai,North,2026-04-15,2026-04-17,Furniture,SKU-3840,9,375,0.0,3375,3375.0,Net banking,Delivered,5,No
+62,Maria,Mehta,maria.mehta62@example.com,52,Delhi,West,2026-11-03,2026-11-11,Clothing,SKU-9920,8,466,0.05,3728,3541.6,UPI,Returned,1,No
+63,John,Khan,john.khan63@example.com,52,Mumbai,West,2026-09-21,2026-10-01,Grocery,SKU-7972,1,392,0.15,392,333.2,Card,Pending,4,Yes
+64,Ananya,Mehta,ananya.mehta64@example.com,53,Bengaluru,East,2026-06-04,2026-06-13,Books,SKU-9880,1,286,0.0,286,286.0,Net banking,Pending,4,No
+65,Rohan,Das,rohan.das65@example.com,31,Bengaluru,North,2026-10-09,2026-10-16,Grocery,SKU-1593,15,310,0.05,4650,4417.5,Cash,Returned,4,No
+66,Aarav,Patel,aarav.patel66@example.com,38,Pune,East,2026-07-16,2026-07-22,Books,SKU-6513,3,443,0.0,1329,1329.0,Net banking,Returned,1,No
+67,Neha,Iyer,neha.iyer67@example.com,37,Bengaluru,South,2026-03-30,2026-04-09,Clothing,SKU-7765,14,85,0.0,1190,1190.0,Cash,Pending,4,No
+68,John,Smith,john.smith68@example.com,48,Mumbai,North,2026-07-25,2026-07-28,Furniture,SKU-3451,16,120,0.15,1920,1632.0,UPI,Delivered,1,No
+69,Rohan,Wang,rohan.wang69@example.com,26,Pune,North,2026-01-02,2026-01-11,Furniture,SKU-9757,4,214,0.05,856,813.2,Net banking,Pending,1,Yes
+70,Chen,Garcia,chen.garcia70@example.com,51,Mumbai,South,2026-04-02,2026-04-04,Books,SKU-3028,4,145,0.1,580,522.0,Net banking,Pending,5,No
+71,John,Patel,john.patel71@example.com,30,Pune,South,2026-02-24,2026-02-27,Grocery,SKU-5220,20,447,0.15,8940,7599.0,Net banking,Pending,4,Yes
+72,Sara,Smith,sara.smith72@example.com,43,Bengaluru,North,2026-12-03,2026-12-12,Books,SKU-5912,16,62,0.0,992,992.0,Card,Shipped,5,No
+73,Vikram,Khan,vikram.khan73@example.com,33,Pune,North,2026-05-12,2026-05-21,Grocery,SKU-9345,14,85,0.05,1190,1130.5,UPI,Returned,3,No
+74,Maria,Mehta,maria.mehta74@example.com,44,Chennai,West,2026-09-13,2026-09-17,Clothing,SKU-3886,9,261,0.05,2349,2231.55,UPI,Returned,5,Yes
+75,Aarav,Das,aarav.das75@example.com,34,Bengaluru,West,2026-11-27,2026-12-05,Clothing,SKU-2939,11,280,0.05,3080,2926.0,UPI,Shipped,3,Yes
+76,Priya,Das,priya.das76@example.com,35,Chennai,South,2026-03-01,2026-03-10,Grocery,SKU-6044,2,298,0.05,596,566.2,Net banking,Pending,1,Yes
+77,Vikram,Roy,vikram.roy77@example.com,64,Bengaluru,East,2026-05-24,2026-06-03,Grocery,SKU-7214,8,53,0.05,424,402.8,Card,Delivered,3,No
+78,Rohan,Patel,rohan.patel78@example.com,23,Bengaluru,North,2026-10-21,2026-10-23,Electronics,SKU-5914,9,470,0.05,4230,4018.5,Cash,Shipped,3,Yes
+79,Neha,Sharma,neha.sharma79@example.com,61,Delhi,North,2026-07-10,2026-07-16,Clothing,SKU-1130,3,81,0.15,243,206.55,Cash,Delivered,3,Yes
+80,Sara,Mehta,sara.mehta80@example.com,47,Chennai,West,2026-10-16,2026-10-21,Furniture,SKU-5958,13,56,0.15,728,618.8,UPI,Delivered,5,Yes
+81,Rohan,Khan,rohan.khan81@example.com,55,Mumbai,East,2026-05-21,2026-05-30,Clothing,SKU-9685,7,469,0.15,3283,2790.55,Cash,Returned,2,No
+82,Priya,Smith,priya.smith82@example.com,56,Chennai,North,2026-10-06,2026-10-16,Clothing,SKU-8298,3,345,0.1,1035,931.5,UPI,Shipped,1,Yes
+83,Ananya,Wang,ananya.wang83@example.com,30,Pune,West,2026-03-23,2026-03-30,Electronics,SKU-3378,11,196,0.1,2156,1940.4,Cash,Pending,5,Yes
+84,Chen,Sharma,chen.sharma84@example.com,22,Pune,West,2026-08-24,2026-08-29,Clothing,SKU-7691,5,204,0.0,1020,1020.0,Net banking,Returned,1,Yes
+85,Maria,Sharma,maria.sharma85@example.com,58,Delhi,East,2026-02-26,2026-03-07,Clothing,SKU-6839,1,425,0.0,425,425.0,Net banking,Shipped,5,Yes
+86,Priya,Das,priya.das86@example.com,23,Bengaluru,West,2026-03-01,2026-03-07,Clothing,SKU-1912,12,456,0.05,5472,5198.4,Net banking,Returned,4,No
+87,Vikram,Smith,vikram.smith87@example.com,60,Chennai,South,2026-11-22,2026-11-23,Clothing,SKU-2859,15,418,0.05,6270,5956.5,UPI,Returned,3,Yes
+88,Sara,Sharma,sara.sharma88@example.com,61,Delhi,West,2026-07-16,2026-07-20,Electronics,SKU-5069,16,469,0.05,7504,7128.8,Cash,Pending,2,No
+89,Maria,Smith,maria.smith89@example.com,49,Pune,North,2026-08-10,2026-08-20,Books,SKU-5365,16,343,0.05,5488,5213.6,UPI,Shipped,1,No
+90,John,Patel,john.patel90@example.com,50,Pune,East,2026-04-04,2026-04-07,Furniture,SKU-9595,1,344,0.0,344,344.0,Card,Pending,1,No
+91,John,Khan,john.khan91@example.com,55,Delhi,West,2026-01-03,2026-01-06,Furniture,SKU-6611,18,366,0.15,6588,5599.8,UPI,Delivered,5,Yes
+92,Rohan,Garcia,rohan.garcia92@example.com,36,Mumbai,South,2026-08-07,2026-08-16,Grocery,SKU-9794,19,21,0.05,399,379.05,Card,Shipped,4,No
+93,Priya,Roy,priya.roy93@example.com,27,Pune,North,2026-10-14,2026-10-23,Furniture,SKU-1199,2,208,0.0,416,416.0,Card,Pending,4,No
+94,John,Iyer,john.iyer94@example.com,61,Pune,West,2026-10-01,2026-10-10,Furniture,SKU-7479,20,78,0.1,1560,1404.0,Net banking,Shipped,4,No
+95,Neha,Iyer,neha.iyer95@example.com,60,Mumbai,East,2026-03-31,2026-04-06,Furniture,SKU-5234,9,300,0.1,2700,2430.0,Cash,Pending,3,No
+96,Vikram,Roy,vikram.roy96@example.com,37,Delhi,South,2026-03-08,2026-03-10,Grocery,SKU-9807,15,16,0.05,240,228.0,UPI,Returned,2,Yes
+97,Chen,Wang,chen.wang97@example.com,61,Mumbai,South,2026-02-12,2026-02-13,Electronics,SKU-7641,13,374,0.05,4862,4618.9,Net banking,Returned,2,Yes
+98,Chen,Das,chen.das98@example.com,29,Bengaluru,South,2026-07-15,2026-07-22,Clothing,SKU-3921,3,484,0.05,1452,1379.4,UPI,Pending,2,No
+99,Maria,Das,maria.das99@example.com,50,Mumbai,East,2026-04-17,2026-04-27,Grocery,SKU-2688,10,55,0.1,550,495.0,Cash,Returned,3,Yes
+100,Aarav,Smith,aarav.smith100@example.com,27,Mumbai,West,2026-11-19,2026-11-29,Furniture,SKU-4405,6,425,0.05,2550,2422.5,Net banking,Delivered,2,No
+101,Chen,Iyer,chen.iyer101@example.com,33,Chennai,West,2026-03-03,2026-03-11,Grocery,SKU-4779,19,140,0.0,2660,2660.0,Cash,Delivered,2,Yes
+102,John,Mehta,john.mehta102@example.com,27,Delhi,South,2026-09-10,2026-09-19,Electronics,SKU-8437,14,214,0.1,2996,2696.4,Card,Returned,2,No
+103,Chen,Smith,chen.smith103@example.com,48,Pune,South,2026-01-22,2026-01-25,Grocery,SKU-9224,8,58,0.0,464,464.0,UPI,Returned,5,No
+104,Ananya,Khan,ananya.khan104@example.com,24,Pune,North,2026-06-24,2026-07-04,Furniture,SKU-3419,12,347,0.0,4164,4164.0,Cash,Returned,1,Yes
+105,Sara,Garcia,sara.garcia105@example.com,38,Bengaluru,West,2026-07-21,2026-07-22,Grocery,SKU-8817,3,214,0.1,642,577.8,Card,Returned,3,No
+106,Rohan,Roy,rohan.roy106@example.com,59,Bengaluru,West,2026-02-03,2026-02-10,Grocery,SKU-1387,19,294,0.1,5586,5027.4,Card,Delivered,5,Yes
+107,Priya,Smith,priya.smith107@example.com,23,Bengaluru,North,2026-10-10,2026-10-18,Electronics,SKU-9840,11,487,0.1,5357,4821.3,Net banking,Pending,5,Yes
+108,Rohan,Smith,rohan.smith108@example.com,30,Chennai,North,2026-10-25,2026-11-01,Clothing,SKU-9333,12,119,0.05,1428,1356.6,Net banking,Pending,3,No
+109,Sara,Smith,sara.smith109@example.com,36,Bengaluru,West,2026-11-19,2026-11-28,Clothing,SKU-2367,2,374,0.0,748,748.0,Card,Shipped,3,No
+110,Priya,Iyer,priya.iyer110@example.com,34,Mumbai,East,2026-05-01,2026-05-09,Electronics,SKU-9391,10,292,0.1,2920,2628.0,Cash,Shipped,5,Yes
+111,Chen,Smith,chen.smith111@example.com,29,Mumbai,West,2026-09-22,2026-09-28,Electronics,SKU-1470,11,484,0.1,5324,4791.6,Cash,Returned,2,Yes
+112,Sara,Das,sara.das112@example.com,28,Chennai,South,2026-04-30,2026-05-10,Grocery,SKU-3006,14,104,0.05,1456,1383.2,Cash,Returned,2,Yes
+113,Neha,Wang,neha.wang113@example.com,61,Mumbai,North,2026-04-23,2026-05-01,Electronics,SKU-3693,11,484,0.1,5324,4791.6,Cash,Delivered,1,Yes
+114,Priya,Das,priya.das114@example.com,49,Bengaluru,South,2026-04-18,2026-04-26,Grocery,SKU-7084,6,27,0.05,162,153.9,Cash,Returned,1,Yes
+115,Sara,Iyer,sara.iyer115@example.com,48,Chennai,West,2026-10-25,2026-10-31,Electronics,SKU-8984,7,360,0.1,2520,2268.0,Card,Delivered,5,No
+116,Sara,Smith,sara.smith116@example.com,65,Chennai,West,2026-04-10,2026-04-20,Grocery,SKU-9209,11,47,0.15,517,439.45,Net banking,Returned,5,No
+117,Rohan,Mehta,rohan.mehta117@example.com,55,Bengaluru,East,2026-11-07,2026-11-12,Electronics,SKU-1751,17,164,0.15,2788,2369.8,Net banking,Returned,3,Yes
+118,Chen,Wang,chen.wang118@example.com,65,Delhi,West,2026-06-21,2026-06-28,Electronics,SKU-2822,7,368,0.15,2576,2189.6,Cash,Delivered,3,Yes
+119,Vikram,Garcia,vikram.garcia119@example.com,58,Mumbai,South,2026-06-08,2026-06-10,Clothing,SKU-2964,1,176,0.1,176,158.4,Card,Shipped,3,No
+120,Sara,Smith,sara.smith120@example.com,57,Bengaluru,East,2026-09-16,2026-09-21,Books,SKU-7888,8,23,0.05,184,174.8,Net banking,Delivered,2,No
+121,Ananya,Roy,ananya.roy121@example.com,35,Delhi,West,2026-11-19,2026-11-26,Furniture,SKU-3490,2,326,0.05,652,619.4,Cash,Pending,1,No
+122,Maria,Wang,maria.wang122@example.com,44,Pune,East,2026-01-16,2026-01-25,Books,SKU-6203,6,355,0.05,2130,2023.5,Card,Pending,5,No
+123,John,Sharma,john.sharma123@example.com,52,Mumbai,South,2026-11-24,2026-12-04,Clothing,SKU-8156,10,395,0.0,3950,3950.0,Cash,Shipped,1,Yes
+124,Sara,Das,sara.das124@example.com,39,Mumbai,North,2026-03-08,2026-03-12,Electronics,SKU-2012,17,271,0.05,4607,4376.65,Net banking,Delivered,1,Yes
+125,Aarav,Sharma,aarav.sharma125@example.com,60,Mumbai,South,2026-01-10,2026-01-18,Furniture,SKU-5362,18,183,0.1,3294,2964.6,Cash,Pending,2,Yes
+126,Ananya,Garcia,ananya.garcia126@example.com,42,Bengaluru,West,2026-01-19,2026-01-21,Electronics,SKU-4031,2,132,0.15,264,224.4,Card,Shipped,2,Yes
+127,Rohan,Mehta,rohan.mehta127@example.com,25,Pune,South,2026-03-16,2026-03-20,Electronics,SKU-5689,4,40,0.1,160,144.0,Cash,Delivered,5,Yes
+128,Maria,Khan,maria.khan128@example.com,24,Delhi,North,2026-03-03,2026-03-05,Electronics,SKU-4601,8,350,0.05,2800,2660.0,Cash,Pending,5,No
+129,Ananya,Sharma,ananya.sharma129@example.com,43,Bengaluru,West,2026-06-16,2026-06-26,Books,SKU-7332,9,401,0.05,3609,3428.55,Card,Returned,2,No
+130,Neha,Iyer,neha.iyer130@example.com,25,Pune,East,2026-05-03,2026-05-12,Clothing,SKU-6489,20,342,0.0,6840,6840.0,Cash,Returned,4,No
+131,Neha,Smith,neha.smith131@example.com,22,Bengaluru,South,2026-09-19,2026-09-24,Furniture,SKU-5951,13,500,0.15,6500,5525.0,UPI,Shipped,2,No
+132,Rohan,Iyer,rohan.iyer132@example.com,43,Bengaluru,South,2026-05-01,2026-05-06,Books,SKU-6074,6,50,0.1,300,270.0,Card,Returned,2,No
+133,Maria,Patel,maria.patel133@example.com,64,Delhi,West,2026-02-05,2026-02-14,Electronics,SKU-1767,5,360,0.1,1800,1620.0,UPI,Pending,3,No
+134,Chen,Smith,chen.smith134@example.com,45,Mumbai,East,2026-04-05,2026-04-15,Furniture,SKU-2022,11,344,0.0,3784,3784.0,UPI,Pending,3,No
+135,Ananya,Smith,ananya.smith135@example.com,21,Delhi,North,2026-10-19,2026-10-22,Furniture,SKU-7043,2,128,0.1,256,230.4,Cash,Shipped,2,Yes
+136,Priya,Mehta,priya.mehta136@example.com,58,Chennai,West,2026-08-13,2026-08-16,Grocery,SKU-6826,19,271,0.15,5149,4376.65,UPI,Returned,1,No
+137,Ananya,Khan,ananya.khan137@example.com,31,Pune,East,2026-01-11,2026-01-14,Electronics,SKU-6903,5,78,0.05,390,370.5,Card,Shipped,2,Yes
+138,Maria,Khan,maria.khan138@example.com,65,Mumbai,South,2026-10-22,2026-10-28,Books,SKU-1593,20,185,0.05,3700,3515.0,Card,Pending,4,No
+139,Rohan,Wang,rohan.wang139@example.com,57,Bengaluru,East,2026-12-07,2026-12-17,Electronics,SKU-8879,3,271,0.1,813,731.7,Cash,Returned,1,No
+140,Priya,Smith,priya.smith140@example.com,41,Bengaluru,East,2026-04-26,2026-05-01,Books,SKU-7815,1,102,0.1,102,91.8,Card,Pending,2,No
+141,Aarav,Patel,aarav.patel141@example.com,43,Chennai,West,2026-05-23,2026-06-02,Clothing,SKU-5192,14,230,0.05,3220,3059.0,UPI,Pending,2,No
+142,Priya,Garcia,priya.garcia142@example.com,49,Delhi,West,2026-07-22,2026-07-26,Electronics,SKU-5056,12,277,0.05,3324,3157.8,Card,Delivered,1,No
+143,Sara,Wang,sara.wang143@example.com,52,Pune,North,2026-10-16,2026-10-23,Grocery,SKU-8381,11,479,0.05,5269,5005.55,UPI,Pending,1,No
+144,Neha,Wang,neha.wang144@example.com,49,Bengaluru,South,2026-02-15,2026-02-18,Furniture,SKU-8245,8,362,0.1,2896,2606.4,Card,Pending,5,No
+145,Rohan,Roy,rohan.roy145@example.com,35,Chennai,North,2026-10-22,2026-10-30,Furniture,SKU-9348,16,254,0.0,4064,4064.0,UPI,Returned,4,Yes
+146,Neha,Mehta,neha.mehta146@example.com,32,Chennai,East,2026-03-09,2026-03-13,Grocery,SKU-8002,5,96,0.1,480,432.0,Net banking,Returned,5,No
+147,Rohan,Das,rohan.das147@example.com,34,Bengaluru,South,2026-10-31,2026-11-01,Clothing,SKU-2950,20,269,0.1,5380,4842.0,Net banking,Returned,5,Yes
+148,Sara,Wang,sara.wang148@example.com,34,Mumbai,North,2026-07-06,2026-07-08,Electronics,SKU-9818,15,427,0.15,6405,5444.25,Net banking,Shipped,4,No
+149,Rohan,Wang,rohan.wang149@example.com,33,Chennai,West,2026-10-28,2026-11-05,Books,SKU-5763,15,277,0.0,4155,4155.0,Cash,Shipped,5,No
+150,Rohan,Sharma,rohan.sharma150@example.com,35,Pune,East,2026-10-09,2026-10-17,Clothing,SKU-2665,18,41,0.0,738,738.0,Net banking,Delivered,4,No
+151,John,Wang,john.wang151@example.com,46,Chennai,West,2026-03-26,2026-04-05,Books,SKU-9282,11,269,0.0,2959,2959.0,UPI,Pending,2,No
+152,Rohan,Roy,rohan.roy152@example.com,62,Delhi,North,2026-08-21,2026-08-23,Books,SKU-1861,7,125,0.05,875,831.25,Net banking,Shipped,3,No
+153,Vikram,Garcia,vikram.garcia153@example.com,40,Bengaluru,West,2026-08-17,2026-08-23,Clothing,SKU-3853,1,208,0.15,208,176.8,Card,Returned,2,No
+154,Rohan,Wang,rohan.wang154@example.com,41,Bengaluru,West,2026-10-02,2026-10-11,Clothing,SKU-6239,4,285,0.0,1140,1140.0,Net banking,Pending,4,No
+155,Chen,Khan,chen.khan155@example.com,36,Mumbai,East,2026-11-01,2026-11-11,Electronics,SKU-6378,6,133,0.05,798,758.1,Net banking,Delivered,3,No
+156,Neha,Roy,neha.roy156@example.com,39,Delhi,East,2026-04-18,2026-04-25,Books,SKU-3877,20,461,0.15,9220,7837.0,Card,Returned,3,Yes
+157,Ananya,Patel,ananya.patel157@example.com,39,Mumbai,West,2026-04-15,2026-04-16,Clothing,SKU-2527,20,173,0.15,3460,2941.0,Net banking,Shipped,1,Yes
+158,Neha,Iyer,neha.iyer158@example.com,61,Chennai,East,2026-10-05,2026-10-09,Furniture,SKU-3594,13,233,0.1,3029,2726.1,UPI,Shipped,2,Yes
+159,Maria,Roy,maria.roy159@example.com,42,Chennai,East,2026-03-10,2026-03-20,Furniture,SKU-1339,17,76,0.15,1292,1098.2,Cash,Shipped,2,Yes
+160,Maria,Roy,maria.roy160@example.com,55,Pune,South,2026-03-10,2026-03-14,Clothing,SKU-3258,16,27,0.0,432,432.0,Cash,Pending,1,No
+161,Maria,Sharma,maria.sharma161@example.com,34,Mumbai,East,2026-05-04,2026-05-05,Clothing,SKU-9502,17,246,0.05,4182,3972.9,UPI,Delivered,1,Yes
+162,John,Smith,john.smith162@example.com,30,Pune,East,2026-05-24,2026-05-30,Books,SKU-7740,4,238,0.15,952,809.2,Net banking,Pending,5,Yes
+163,Ananya,Patel,ananya.patel163@example.com,36,Pune,West,2026-01-11,2026-01-21,Books,SKU-2562,5,131,0.05,655,622.25,Card,Shipped,5,Yes
+164,Aarav,Garcia,aarav.garcia164@example.com,65,Bengaluru,West,2026-05-01,2026-05-07,Grocery,SKU-1774,9,222,0.05,1998,1898.1,Net banking,Shipped,5,No
+165,Sara,Sharma,sara.sharma165@example.com,61,Mumbai,West,2026-11-22,2026-11-25,Electronics,SKU-6987,12,70,0.05,840,798.0,UPI,Shipped,3,Yes
+166,Maria,Sharma,maria.sharma166@example.com,51,Chennai,North,2026-02-17,2026-02-20,Grocery,SKU-7448,16,44,0.15,704,598.4,Net banking,Shipped,5,No
+167,Maria,Smith,maria.smith167@example.com,58,Chennai,East,2026-04-18,2026-04-20,Electronics,SKU-6814,15,69,0.0,1035,1035.0,Card,Shipped,1,Yes
+168,Aarav,Das,aarav.das168@example.com,40,Pune,North,2026-02-16,2026-02-26,Books,SKU-5886,14,476,0.05,6664,6330.8,Net banking,Delivered,5,Yes
+169,Vikram,Roy,vikram.roy169@example.com,41,Pune,West,2026-05-18,2026-05-27,Electronics,SKU-5405,16,234,0.05,3744,3556.8,UPI,Returned,4,No
+170,Sara,Roy,sara.roy170@example.com,64,Chennai,West,2026-07-31,2026-08-08,Furniture,SKU-6019,6,174,0.15,1044,887.4,Card,Delivered,2,No
+171,Priya,Smith,priya.smith171@example.com,40,Delhi,North,2026-10-05,2026-10-14,Furniture,SKU-8456,9,442,0.1,3978,3580.2,Card,Returned,4,No
+172,Chen,Smith,chen.smith172@example.com,33,Bengaluru,North,2026-10-03,2026-10-11,Clothing,SKU-1196,5,374,0.0,1870,1870.0,Cash,Delivered,5,No
+173,Priya,Patel,priya.patel173@example.com,60,Pune,East,2026-02-16,2026-02-26,Electronics,SKU-4079,11,319,0.15,3509,2982.65,UPI,Delivered,5,Yes
+174,Aarav,Patel,aarav.patel174@example.com,31,Chennai,South,2026-04-13,2026-04-17,Furniture,SKU-2469,18,281,0.1,5058,4552.2,Cash,Returned,3,Yes
+175,Vikram,Roy,vikram.roy175@example.com,22,Pune,East,2026-01-30,2026-02-07,Books,SKU-8151,8,45,0.1,360,324.0,Card,Shipped,2,Yes
+176,John,Garcia,john.garcia176@example.com,30,Delhi,South,2026-09-19,2026-09-23,Electronics,SKU-6988,12,491,0.1,5892,5302.8,Card,Returned,3,Yes
+177,Ananya,Mehta,ananya.mehta177@example.com,51,Chennai,North,2026-02-24,2026-03-04,Clothing,SKU-5300,5,363,0.15,1815,1542.75,Cash,Shipped,2,No
+178,Aarav,Garcia,aarav.garcia178@example.com,35,Pune,North,2026-03-09,2026-03-14,Grocery,SKU-8145,15,284,0.0,4260,4260.0,UPI,Pending,1,Yes
+179,Ananya,Wang,ananya.wang179@example.com,43,Chennai,West,2026-09-12,2026-09-19,Grocery,SKU-7911,19,69,0.05,1311,1245.45,Card,Returned,2,No
+180,Rohan,Sharma,rohan.sharma180@example.com,27,Delhi,East,2026-11-23,2026-12-01,Grocery,SKU-7918,10,208,0.15,2080,1768.0,Cash,Delivered,3,Yes
+181,Chen,Das,chen.das181@example.com,63,Mumbai,East,2026-10-15,2026-10-23,Clothing,SKU-2551,9,493,0.0,4437,4437.0,Cash,Shipped,1,No
+182,John,Sharma,john.sharma182@example.com,46,Pune,South,2026-10-14,2026-10-23,Electronics,SKU-7160,16,308,0.05,4928,4681.6,Card,Returned,5,Yes
+183,Ananya,Sharma,ananya.sharma183@example.com,23,Bengaluru,North,2026-11-09,2026-11-11,Electronics,SKU-1742,15,52,0.1,780,702.0,Cash,Pending,3,Yes
+184,Chen,Wang,chen.wang184@example.com,61,Bengaluru,South,2026-03-29,2026-04-04,Grocery,SKU-4812,20,193,0.1,3860,3474.0,UPI,Shipped,3,No
+185,Chen,Smith,chen.smith185@example.com,51,Bengaluru,South,2026-12-03,2026-12-06,Furniture,SKU-3641,10,310,0.0,3100,3100.0,Card,Pending,4,Yes
+186,Rohan,Iyer,rohan.iyer186@example.com,45,Delhi,South,2026-06-11,2026-06-12,Books,SKU-4539,18,478,0.0,8604,8604.0,Net banking,Delivered,3,Yes
+187,Vikram,Das,vikram.das187@example.com,25,Delhi,North,2026-02-05,2026-02-14,Books,SKU-8510,15,182,0.0,2730,2730.0,Card,Shipped,4,No
+188,Chen,Patel,chen.patel188@example.com,34,Chennai,East,2026-06-07,2026-06-12,Clothing,SKU-6725,7,17,0.05,119,113.05,Cash,Pending,1,Yes
+189,Aarav,Wang,aarav.wang189@example.com,49,Bengaluru,North,2026-06-11,2026-06-15,Electronics,SKU-4163,2,115,0.0,230,230.0,Card,Shipped,2,Yes
+190,Maria,Sharma,maria.sharma190@example.com,55,Mumbai,South,2026-03-30,2026-04-02,Electronics,SKU-1261,18,126,0.15,2268,1927.8,UPI,Pending,5,Yes
+191,Chen,Das,chen.das191@example.com,55,Bengaluru,East,2026-01-05,2026-01-10,Grocery,SKU-7315,9,109,0.15,981,833.85,Net banking,Returned,3,Yes
+192,Rohan,Wang,rohan.wang192@example.com,34,Chennai,North,2026-11-13,2026-11-22,Electronics,SKU-6196,19,211,0.05,4009,3808.55,UPI,Shipped,3,No
+193,Aarav,Garcia,aarav.garcia193@example.com,29,Chennai,West,2026-01-18,2026-01-27,Books,SKU-9917,19,253,0.0,4807,4807.0,Cash,Delivered,2,Yes
+194,Vikram,Garcia,vikram.garcia194@example.com,38,Delhi,South,2026-10-19,2026-10-23,Electronics,SKU-4455,10,475,0.0,4750,4750.0,Net banking,Shipped,1,No
+195,Vikram,Sharma,vikram.sharma195@example.com,58,Pune,West,2026-01-21,2026-01-24,Furniture,SKU-8678,5,420,0.0,2100,2100.0,Card,Returned,2,Yes
+196,Rohan,Smith,rohan.smith196@example.com,63,Bengaluru,West,2026-09-20,2026-09-30,Furniture,SKU-8259,17,253,0.15,4301,3655.85,Cash,Returned,3,No
+197,Sara,Khan,sara.khan197@example.com,64,Chennai,East,2026-04-03,2026-04-05,Electronics,SKU-7872,13,471,0.0,6123,6123.0,Net banking,Delivered,4,Yes
+198,Ananya,Wang,ananya.wang198@example.com,64,Mumbai,East,2026-06-21,2026-07-01,Grocery,SKU-6488,12,272,0.0,3264,3264.0,UPI,Shipped,4,No
+199,Maria,Khan,maria.khan199@example.com,53,Bengaluru,North,2026-01-15,2026-01-20,Clothing,SKU-1406,16,393,0.15,6288,5344.8,Card,Pending,5,Yes
+200,Ananya,Mehta,ananya.mehta200@example.com,46,Pune,West,2026-07-10,2026-07-12,Grocery,SKU-9007,3,97,0.15,291,247.35,Card,Delivered,1,Yes
+201,Vikram,Sharma,vikram.sharma201@example.com,51,Chennai,East,2026-10-03,2026-10-04,Books,SKU-6601,9,169,0.05,1521,1444.95,UPI,Shipped,3,Yes
+202,Aarav,Wang,aarav.wang202@example.com,32,Delhi,North,2026-03-20,2026-03-27,Electronics,SKU-3854,17,111,0.15,1887,1603.95,Cash,Delivered,4,Yes
+203,Aarav,Garcia,aarav.garcia203@example.com,49,Delhi,North,2026-09-23,2026-10-03,Books,SKU-7726,8,427,0.1,3416,3074.4,Net banking,Returned,3,No
+204,Neha,Roy,neha.roy204@example.com,31,Pune,South,2026-08-03,2026-08-12,Grocery,SKU-9319,1,50,0.15,50,42.5,UPI,Pending,4,No
+205,Vikram,Smith,vikram.smith205@example.com,45,Bengaluru,South,2026-10-10,2026-10-16,Grocery,SKU-9924,15,455,0.15,6825,5801.25,UPI,Pending,1,Yes
+206,Vikram,Garcia,vikram.garcia206@example.com,22,Delhi,West,2026-09-09,2026-09-11,Furniture,SKU-3491,6,145,0.1,870,783.0,Card,Returned,1,Yes
+207,Priya,Patel,priya.patel207@example.com,24,Bengaluru,North,2026-01-13,2026-01-22,Books,SKU-4405,15,291,0.15,4365,3710.25,Cash,Returned,1,No
+208,Neha,Garcia,neha.garcia208@example.com,49,Chennai,East,2026-04-28,2026-05-05,Books,SKU-8140,13,158,0.0,2054,2054.0,Cash,Shipped,2,Yes
+209,Neha,Smith,neha.smith209@example.com,32,Delhi,North,2026-10-22,2026-10-31,Furniture,SKU-8819,13,44,0.1,572,514.8,UPI,Pending,5,Yes
+210,Ananya,Mehta,ananya.mehta210@example.com,46,Pune,West,2026-11-28,2026-12-04,Electronics,SKU-9719,6,444,0.05,2664,2530.8,Card,Delivered,3,Yes
+211,Rohan,Khan,rohan.khan211@example.com,59,Bengaluru,West,2026-08-07,2026-08-13,Electronics,SKU-1897,13,237,0.1,3081,2772.9,UPI,Returned,2,Yes
+212,Aarav,Patel,aarav.patel212@example.com,50,Pune,East,2026-04-10,2026-04-15,Grocery,SKU-7296,1,103,0.1,103,92.7,Card,Returned,4,Yes
+213,Priya,Smith,priya.smith213@example.com,45,Mumbai,East,2026-11-19,2026-11-25,Electronics,SKU-8194,5,361,0.0,1805,1805.0,Cash,Delivered,5,No
+214,John,Sharma,john.sharma214@example.com,27,Pune,West,2026-11-30,2026-12-02,Grocery,SKU-1286,19,426,0.15,8094,6879.9,Card,Returned,3,Yes
+215,John,Sharma,john.sharma215@example.com,65,Chennai,West,2026-09-22,2026-09-25,Grocery,SKU-8686,5,485,0.1,2425,2182.5,Cash,Pending,1,No
+216,Chen,Roy,chen.roy216@example.com,31,Pune,West,2026-06-15,2026-06-25,Grocery,SKU-3057,14,477,0.05,6678,6344.1,Card,Returned,3,No
+217,Maria,Sharma,maria.sharma217@example.com,38,Mumbai,East,2026-07-18,2026-07-19,Electronics,SKU-2750,10,91,0.1,910,819.0,Net banking,Shipped,4,Yes
+218,Ananya,Sharma,ananya.sharma218@example.com,23,Chennai,North,2026-02-19,2026-02-20,Clothing,SKU-7798,8,50,0.0,400,400.0,UPI,Pending,1,Yes
+219,John,Roy,john.roy219@example.com,55,Chennai,West,2026-03-23,2026-03-26,Clothing,SKU-7521,20,430,0.05,8600,8170.0,UPI,Pending,5,Yes
+220,Aarav,Sharma,aarav.sharma220@example.com,26,Mumbai,North,2026-08-19,2026-08-24,Grocery,SKU-5997,19,162,0.0,3078,3078.0,Cash,Returned,4,Yes
+221,Ananya,Mehta,ananya.mehta221@example.com,49,Mumbai,West,2026-07-07,2026-07-10,Clothing,SKU-2865,5,270,0.0,1350,1350.0,Cash,Pending,2,No
+222,Sara,Iyer,sara.iyer222@example.com,51,Bengaluru,South,2026-04-28,2026-05-05,Clothing,SKU-8003,18,124,0.0,2232,2232.0,Net banking,Delivered,3,Yes
+223,Chen,Mehta,chen.mehta223@example.com,35,Delhi,West,2026-04-17,2026-04-23,Clothing,SKU-1024,17,173,0.05,2941,2793.95,Net banking,Shipped,4,No
+224,Priya,Das,priya.das224@example.com,48,Pune,South,2026-02-25,2026-02-27,Books,SKU-9487,9,61,0.05,549,521.55,UPI,Shipped,2,No
+225,Neha,Smith,neha.smith225@example.com,30,Mumbai,South,2026-10-18,2026-10-23,Books,SKU-9781,12,392,0.1,4704,4233.6,Card,Pending,1,Yes
+226,Ananya,Mehta,ananya.mehta226@example.com,65,Bengaluru,South,2026-07-08,2026-07-10,Electronics,SKU-7427,8,47,0.15,376,319.6,Cash,Pending,4,No
+227,Sara,Mehta,sara.mehta227@example.com,60,Mumbai,West,2026-06-30,2026-07-04,Grocery,SKU-8733,13,396,0.1,5148,4633.2,Cash,Pending,1,Yes
+228,Sara,Das,sara.das228@example.com,49,Bengaluru,West,2026-10-02,2026-10-09,Grocery,SKU-1074,2,97,0.05,194,184.3,Card,Returned,2,Yes
+229,Maria,Garcia,maria.garcia229@example.com,31,Pune,South,2026-11-27,2026-12-02,Grocery,SKU-1592,16,60,0.15,960,816.0,Cash,Pending,2,No
+230,Chen,Mehta,chen.mehta230@example.com,54,Bengaluru,South,2026-06-20,2026-06-25,Electronics,SKU-6088,16,78,0.15,1248,1060.8,Cash,Returned,3,No
+231,Rohan,Mehta,rohan.mehta231@example.com,37,Pune,West,2026-03-18,2026-03-26,Furniture,SKU-7284,9,419,0.1,3771,3393.9,Card,Delivered,5,Yes
+232,Neha,Sharma,neha.sharma232@example.com,47,Mumbai,East,2026-01-21,2026-01-24,Electronics,SKU-6642,17,391,0.1,6647,5982.3,UPI,Pending,5,No
+233,Ananya,Das,ananya.das233@example.com,62,Pune,North,2026-01-10,2026-01-13,Clothing,SKU-4431,3,26,0.1,78,70.2,Net banking,Pending,2,Yes
+234,Aarav,Wang,aarav.wang234@example.com,39,Pune,North,2026-07-14,2026-07-18,Clothing,SKU-7869,13,455,0.0,5915,5915.0,Net banking,Shipped,5,Yes
+235,Neha,Garcia,neha.garcia235@example.com,52,Mumbai,West,2026-09-22,2026-09-29,Furniture,SKU-5188,6,409,0.05,2454,2331.3,Card,Pending,1,No
+236,Priya,Iyer,priya.iyer236@example.com,40,Mumbai,East,2026-08-11,2026-08-12,Books,SKU-3876,20,139,0.15,2780,2363.0,Cash,Shipped,2,Yes
+237,John,Das,john.das237@example.com,45,Bengaluru,North,2026-01-02,2026-01-07,Furniture,SKU-4275,1,300,0.1,300,270.0,Card,Shipped,5,No
+238,Chen,Roy,chen.roy238@example.com,63,Mumbai,West,2026-01-10,2026-01-20,Furniture,SKU-1874,1,122,0.15,122,103.7,Net banking,Returned,2,Yes
+239,Ananya,Patel,ananya.patel239@example.com,63,Bengaluru,South,2026-12-07,2026-12-16,Grocery,SKU-5190,20,241,0.1,4820,4338.0,Net banking,Shipped,3,No
+240,Rohan,Mehta,rohan.mehta240@example.com,62,Delhi,South,2026-09-14,2026-09-23,Electronics,SKU-2726,12,306,0.1,3672,3304.8,UPI,Pending,2,No
+241,Ananya,Iyer,ananya.iyer241@example.com,37,Bengaluru,South,2026-07-18,2026-07-23,Books,SKU-1684,2,321,0.05,642,609.9,Card,Shipped,4,No
+242,Vikram,Smith,vikram.smith242@example.com,33,Bengaluru,East,2026-11-13,2026-11-18,Books,SKU-3501,13,408,0.1,5304,4773.6,Cash,Shipped,4,Yes
+243,Priya,Mehta,priya.mehta243@example.com,50,Bengaluru,North,2026-04-17,2026-04-22,Clothing,SKU-1070,3,406,0.15,1218,1035.3,Net banking,Returned,4,No
+244,Neha,Roy,neha.roy244@example.com,46,Bengaluru,North,2026-08-10,2026-08-12,Furniture,SKU-6524,16,399,0.05,6384,6064.8,Cash,Returned,4,Yes
+245,John,Sharma,john.sharma245@example.com,35,Pune,West,2026-02-27,2026-03-02,Furniture,SKU-4606,14,321,0.05,4494,4269.3,Card,Pending,3,No
+246,Rohan,Garcia,rohan.garcia246@example.com,53,Delhi,South,2026-01-20,2026-01-23,Electronics,SKU-5484,16,298,0.05,4768,4529.6,Card,Delivered,3,No
+247,Ananya,Sharma,ananya.sharma247@example.com,25,Delhi,West,2026-03-07,2026-03-12,Furniture,SKU-2195,10,346,0.05,3460,3287.0,UPI,Shipped,5,No
+248,Ananya,Garcia,ananya.garcia248@example.com,59,Mumbai,West,2026-03-30,2026-04-03,Furniture,SKU-2192,18,444,0.15,7992,6793.2,UPI,Shipped,2,Yes
+249,Chen,Mehta,chen.mehta249@example.com,43,Chennai,East,2026-02-10,2026-02-13,Grocery,SKU-8695,3,404,0.1,1212,1090.8,Net banking,Shipped,2,Yes
+250,John,Garcia,john.garcia250@example.com,46,Bengaluru,South,2026-10-15,2026-10-16,Electronics,SKU-7017,12,124,0.15,1488,1264.8,Net banking,Shipped,4,No
+251,Neha,Iyer,neha.iyer251@example.com,39,Chennai,South,2026-10-02,2026-10-05,Grocery,SKU-4610,15,112,0.15,1680,1428.0,Cash,Delivered,1,Yes
+252,John,Das,john.das252@example.com,24,Pune,South,2026-09-10,2026-09-11,Clothing,SKU-5905,7,353,0.1,2471,2223.9,UPI,Returned,1,No
+253,Neha,Garcia,neha.garcia253@example.com,53,Mumbai,West,2026-03-28,2026-03-31,Electronics,SKU-9428,8,341,0.0,2728,2728.0,Net banking,Returned,3,No
+254,Aarav,Roy,aarav.roy254@example.com,21,Chennai,North,2026-09-23,2026-09-27,Clothing,SKU-1585,14,209,0.05,2926,2779.7,UPI,Returned,2,No
+255,Rohan,Iyer,rohan.iyer255@example.com,53,Mumbai,North,2026-02-17,2026-02-24,Books,SKU-7006,9,268,0.15,2412,2050.2,UPI,Delivered,5,No
+256,Ananya,Wang,ananya.wang256@example.com,54,Bengaluru,East,2026-04-11,2026-04-19,Grocery,SKU-9288,7,96,0.05,672,638.4,UPI,Shipped,3,Yes
+257,Sara,Sharma,sara.sharma257@example.com,54,Delhi,West,2026-02-15,2026-02-24,Electronics,SKU-7713,2,329,0.1,658,592.2,UPI,Delivered,2,No
+258,Neha,Wang,neha.wang258@example.com,26,Pune,East,2026-08-26,2026-08-27,Clothing,SKU-4466,7,467,0.15,3269,2778.65,Cash,Pending,1,Yes
+259,Maria,Garcia,maria.garcia259@example.com,62,Delhi,East,2026-06-03,2026-06-09,Furniture,SKU-1670,10,368,0.05,3680,3496.0,Card,Delivered,2,No
+260,Neha,Sharma,neha.sharma260@example.com,61,Delhi,North,2026-02-03,2026-02-06,Books,SKU-6692,9,418,0.1,3762,3385.8,Cash,Returned,1,No
+261,Priya,Mehta,priya.mehta261@example.com,54,Chennai,West,2026-04-28,2026-05-08,Clothing,SKU-1170,14,394,0.05,5516,5240.2,Card,Shipped,4,Yes
+262,Neha,Patel,neha.patel262@example.com,62,Chennai,South,2026-10-13,2026-10-16,Books,SKU-3274,20,485,0.05,9700,9215.0,Cash,Shipped,2,Yes
+263,Sara,Patel,sara.patel263@example.com,38,Bengaluru,East,2026-11-02,2026-11-03,Furniture,SKU-1142,5,406,0.0,2030,2030.0,Card,Returned,4,No
+264,Vikram,Iyer,vikram.iyer264@example.com,43,Bengaluru,West,2026-08-18,2026-08-21,Clothing,SKU-1130,13,228,0.1,2964,2667.6,Cash,Shipped,1,No
+265,Aarav,Sharma,aarav.sharma265@example.com,61,Delhi,South,2026-01-02,2026-01-09,Grocery,SKU-7364,3,314,0.15,942,800.7,UPI,Pending,2,Yes
+266,Rohan,Patel,rohan.patel266@example.com,56,Delhi,South,2026-03-04,2026-03-10,Grocery,SKU-9788,11,187,0.0,2057,2057.0,Net banking,Delivered,4,No
+267,Rohan,Iyer,rohan.iyer267@example.com,64,Pune,North,2026-04-05,2026-04-13,Books,SKU-4582,20,62,0.1,1240,1116.0,Card,Delivered,3,No
+268,John,Smith,john.smith268@example.com,60,Chennai,North,2026-09-22,2026-09-26,Books,SKU-6695,19,177,0.15,3363,2858.55,Net banking,Pending,1,No
+269,Neha,Sharma,neha.sharma269@example.com,63,Delhi,South,2026-07-30,2026-08-04,Grocery,SKU-1757,8,498,0.1,3984,3585.6,UPI,Pending,1,Yes
+270,Vikram,Roy,vikram.roy270@example.com,56,Pune,South,2026-11-24,2026-12-02,Books,SKU-1894,4,490,0.05,1960,1862.0,UPI,Returned,3,No
+271,John,Patel,john.patel271@example.com,35,Pune,West,2026-09-18,2026-09-20,Grocery,SKU-6926,19,233,0.05,4427,4205.65,UPI,Delivered,2,Yes
+272,Aarav,Smith,aarav.smith272@example.com,47,Delhi,South,2026-10-13,2026-10-14,Furniture,SKU-9362,8,132,0.15,1056,897.6,Card,Shipped,5,Yes
+273,Aarav,Iyer,aarav.iyer273@example.com,42,Delhi,North,2026-07-04,2026-07-09,Books,SKU-6826,18,146,0.05,2628,2496.6,Card,Delivered,4,Yes
+274,Neha,Mehta,neha.mehta274@example.com,45,Pune,East,2026-06-07,2026-06-09,Grocery,SKU-1185,10,355,0.15,3550,3017.5,Card,Returned,1,Yes
+275,Priya,Sharma,priya.sharma275@example.com,42,Delhi,East,2026-04-19,2026-04-24,Books,SKU-8620,8,250,0.0,2000,2000.0,UPI,Returned,4,Yes
+276,Aarav,Patel,aarav.patel276@example.com,39,Pune,South,2026-04-15,2026-04-25,Books,SKU-7144,10,379,0.15,3790,3221.5,Net banking,Shipped,2,No
+277,Aarav,Mehta,aarav.mehta277@example.com,28,Chennai,North,2026-06-30,2026-07-04,Books,SKU-7357,9,252,0.15,2268,1927.8,UPI,Returned,1,Yes
+278,John,Garcia,john.garcia278@example.com,53,Delhi,North,2026-02-04,2026-02-14,Furniture,SKU-9237,12,279,0.05,3348,3180.6,Net banking,Pending,3,No
+279,Rohan,Sharma,rohan.sharma279@example.com,44,Delhi,East,2026-08-12,2026-08-16,Books,SKU-8762,15,232,0.1,3480,3132.0,Cash,Returned,3,No
+280,Maria,Patel,maria.patel280@example.com,64,Bengaluru,South,2026-08-18,2026-08-27,Clothing,SKU-5067,4,492,0.1,1968,1771.2,UPI,Shipped,3,Yes
+281,John,Sharma,john.sharma281@example.com,25,Mumbai,South,2026-03-11,2026-03-19,Grocery,SKU-7217,14,213,0.05,2982,2832.9,UPI,Pending,5,No
+282,Vikram,Sharma,vikram.sharma282@example.com,39,Bengaluru,West,2026-08-09,2026-08-18,Electronics,SKU-3436,10,86,0.0,860,860.0,Card,Shipped,5,No
+283,John,Patel,john.patel283@example.com,23,Bengaluru,West,2026-06-07,2026-06-08,Clothing,SKU-5660,2,193,0.1,386,347.4,UPI,Pending,3,Yes
+284,Vikram,Das,vikram.das284@example.com,29,Delhi,West,2026-01-19,2026-01-25,Clothing,SKU-8717,11,294,0.0,3234,3234.0,UPI,Pending,1,No
+285,Aarav,Das,aarav.das285@example.com,55,Pune,North,2026-08-04,2026-08-14,Grocery,SKU-7375,20,301,0.0,6020,6020.0,Card,Delivered,5,Yes
+286,John,Patel,john.patel286@example.com,58,Mumbai,West,2026-07-01,2026-07-09,Grocery,SKU-6229,16,453,0.05,7248,6885.6,UPI,Delivered,2,No
+287,Maria,Mehta,maria.mehta287@example.com,49,Chennai,East,2026-08-02,2026-08-04,Electronics,SKU-7942,14,333,0.0,4662,4662.0,UPI,Pending,2,Yes
+288,Maria,Smith,maria.smith288@example.com,27,Delhi,East,2026-12-05,2026-12-08,Furniture,SKU-6413,4,313,0.1,1252,1126.8,Card,Shipped,3,Yes
+289,Maria,Roy,maria.roy289@example.com,44,Chennai,West,2026-07-17,2026-07-20,Furniture,SKU-1005,15,426,0.15,6390,5431.5,UPI,Pending,2,Yes
+290,Ananya,Iyer,ananya.iyer290@example.com,26,Pune,West,2026-03-12,2026-03-19,Grocery,SKU-7948,8,480,0.15,3840,3264.0,Net banking,Returned,3,No
+291,Rohan,Khan,rohan.khan291@example.com,29,Pune,South,2026-11-09,2026-11-12,Books,SKU-8246,13,28,0.1,364,327.6,Card,Pending,2,Yes
+292,Vikram,Roy,vikram.roy292@example.com,30,Chennai,North,2026-06-19,2026-06-29,Books,SKU-2198,19,471,0.15,8949,7606.65,Card,Delivered,1,Yes
+293,Priya,Iyer,priya.iyer293@example.com,48,Bengaluru,East,2026-04-17,2026-04-23,Furniture,SKU-3596,18,138,0.0,2484,2484.0,Net banking,Delivered,3,Yes
+294,John,Wang,john.wang294@example.com,63,Mumbai,South,2026-01-06,2026-01-13,Grocery,SKU-4458,11,267,0.0,2937,2937.0,UPI,Delivered,2,No
+295,Chen,Sharma,chen.sharma295@example.com,40,Delhi,West,2026-12-04,2026-12-05,Electronics,SKU-5720,11,368,0.1,4048,3643.2,UPI,Delivered,5,No
+296,Aarav,Iyer,aarav.iyer296@example.com,62,Chennai,West,2026-05-12,2026-05-20,Furniture,SKU-2267,9,64,0.05,576,547.2,UPI,Pending,1,Yes
+297,Rohan,Iyer,rohan.iyer297@example.com,21,Delhi,East,2026-02-25,2026-02-28,Clothing,SKU-2552,8,313,0.15,2504,2128.4,Card,Pending,2,No
+298,Vikram,Das,vikram.das298@example.com,40,Chennai,North,2026-03-13,2026-03-18,Grocery,SKU-2645,5,482,0.1,2410,2169.0,UPI,Returned,4,Yes
+299,Aarav,Garcia,aarav.garcia299@example.com,65,Pune,West,2026-05-31,2026-06-06,Furniture,SKU-4429,16,338,0.0,5408,5408.0,Net banking,Shipped,5,Yes
+300,Rohan,Garcia,rohan.garcia300@example.com,35,Mumbai,South,2026-09-09,2026-09-11,Clothing,SKU-2093,7,377,0.1,2639,2375.1,Card,Shipped,4,No
+301,John,Wang,john.wang301@example.com,59,Chennai,West,2026-12-03,2026-12-09,Electronics,SKU-4335,15,428,0.15,6420,5457.0,Cash,Shipped,5,Yes
+302,John,Khan,john.khan302@example.com,35,Delhi,West,2026-11-25,2026-11-29,Clothing,SKU-6062,11,62,0.0,682,682.0,Cash,Shipped,1,Yes
+303,Sara,Mehta,sara.mehta303@example.com,43,Delhi,West,2026-01-08,2026-01-16,Books,SKU-2840,10,102,0.0,1020,1020.0,UPI,Pending,1,Yes
+304,Ananya,Iyer,ananya.iyer304@example.com,46,Chennai,East,2026-07-13,2026-07-15,Electronics,SKU-9961,7,228,0.05,1596,1516.2,Net banking,Pending,3,No
+305,Neha,Smith,neha.smith305@example.com,40,Bengaluru,North,2026-07-18,2026-07-27,Books,SKU-5529,1,487,0.0,487,487.0,Card,Returned,3,No
+306,Maria,Roy,maria.roy306@example.com,53,Mumbai,West,2026-03-29,2026-04-03,Furniture,SKU-6156,18,440,0.05,7920,7524.0,UPI,Delivered,5,Yes
+307,John,Garcia,john.garcia307@example.com,37,Delhi,East,2026-02-17,2026-02-27,Furniture,SKU-8424,19,139,0.05,2641,2508.95,Net banking,Delivered,2,No
+308,Chen,Iyer,chen.iyer308@example.com,53,Pune,North,2026-08-28,2026-09-04,Electronics,SKU-5818,5,220,0.0,1100,1100.0,Net banking,Returned,1,No
+309,John,Sharma,john.sharma309@example.com,37,Bengaluru,North,2026-05-30,2026-06-02,Grocery,SKU-1900,9,317,0.0,2853,2853.0,UPI,Pending,1,Yes
+310,Vikram,Garcia,vikram.garcia310@example.com,54,Pune,North,2026-02-10,2026-02-17,Clothing,SKU-3450,17,409,0.05,6953,6605.35,Net banking,Returned,5,No
+311,Vikram,Wang,vikram.wang311@example.com,61,Mumbai,South,2026-01-10,2026-01-20,Grocery,SKU-6959,18,49,0.05,882,837.9,Net banking,Shipped,2,Yes
+312,John,Sharma,john.sharma312@example.com,44,Bengaluru,East,2026-05-09,2026-05-16,Books,SKU-8797,3,192,0.1,576,518.4,Net banking,Pending,3,No
+313,Rohan,Iyer,rohan.iyer313@example.com,57,Pune,North,2026-08-07,2026-08-12,Grocery,SKU-9082,16,138,0.1,2208,1987.2,Cash,Returned,2,No
+314,Rohan,Wang,rohan.wang314@example.com,25,Chennai,East,2026-06-20,2026-06-23,Books,SKU-7715,5,458,0.05,2290,2175.5,Cash,Pending,2,Yes
+315,Maria,Smith,maria.smith315@example.com,46,Pune,North,2026-09-06,2026-09-13,Clothing,SKU-8984,3,435,0.1,1305,1174.5,UPI,Pending,2,Yes
+316,John,Patel,john.patel316@example.com,51,Chennai,West,2026-03-15,2026-03-24,Furniture,SKU-9093,4,411,0.1,1644,1479.6,UPI,Delivered,2,No
+317,Neha,Mehta,neha.mehta317@example.com,26,Delhi,North,2026-08-12,2026-08-22,Clothing,SKU-7631,16,158,0.0,2528,2528.0,Cash,Shipped,3,No
+318,Neha,Wang,neha.wang318@example.com,64,Bengaluru,North,2026-03-03,2026-03-08,Furniture,SKU-2781,11,431,0.1,4741,4266.9,Cash,Delivered,3,No
+319,Priya,Garcia,priya.garcia319@example.com,30,Pune,North,2026-07-10,2026-07-12,Books,SKU-8281,15,160,0.1,2400,2160.0,Cash,Delivered,4,Yes
+320,Rohan,Smith,rohan.smith320@example.com,39,Bengaluru,South,2026-03-29,2026-04-02,Grocery,SKU-2003,5,114,0.15,570,484.5,Net banking,Pending,4,No
+321,Maria,Smith,maria.smith321@example.com,43,Mumbai,East,2026-04-26,2026-04-28,Books,SKU-9931,14,226,0.0,3164,3164.0,Net banking,Pending,2,Yes
+322,Priya,Mehta,priya.mehta322@example.com,41,Pune,North,2026-08-28,2026-09-05,Grocery,SKU-5589,16,462,0.15,7392,6283.2,Card,Shipped,4,Yes
+323,Rohan,Garcia,rohan.garcia323@example.com,21,Chennai,North,2026-03-17,2026-03-19,Electronics,SKU-6412,4,226,0.05,904,858.8,Card,Pending,4,No
+324,Priya,Garcia,priya.garcia324@example.com,46,Chennai,South,2026-08-14,2026-08-22,Grocery,SKU-8833,15,163,0.15,2445,2078.25,Net banking,Delivered,3,No
+325,Rohan,Mehta,rohan.mehta325@example.com,23,Mumbai,East,2026-12-04,2026-12-10,Electronics,SKU-3651,2,58,0.05,116,110.2,Net banking,Returned,5,Yes
+326,John,Das,john.das326@example.com,24,Mumbai,South,2026-07-22,2026-07-26,Grocery,SKU-8963,19,215,0.0,4085,4085.0,Net banking,Pending,2,No
+327,Sara,Iyer,sara.iyer327@example.com,30,Delhi,South,2026-10-11,2026-10-15,Electronics,SKU-4482,19,299,0.05,5681,5396.95,Net banking,Returned,3,No
+328,John,Das,john.das328@example.com,38,Chennai,North,2026-07-14,2026-07-23,Clothing,SKU-2781,1,225,0.05,225,213.75,UPI,Returned,3,Yes
+329,Chen,Wang,chen.wang329@example.com,28,Mumbai,East,2026-05-09,2026-05-16,Books,SKU-6975,19,453,0.1,8607,7746.3,Net banking,Returned,4,No
+330,Chen,Sharma,chen.sharma330@example.com,35,Mumbai,North,2026-06-15,2026-06-21,Electronics,SKU-3942,2,433,0.15,866,736.1,Net banking,Delivered,2,Yes
+331,Maria,Patel,maria.patel331@example.com,65,Bengaluru,South,2026-08-31,2026-09-04,Electronics,SKU-5789,6,331,0.1,1986,1787.4,Net banking,Returned,5,No
+332,Ananya,Sharma,ananya.sharma332@example.com,33,Delhi,East,2026-04-12,2026-04-14,Clothing,SKU-3761,10,250,0.05,2500,2375.0,Net banking,Pending,2,No
+333,John,Patel,john.patel333@example.com,21,Chennai,South,2026-04-29,2026-05-07,Grocery,SKU-3060,12,319,0.1,3828,3445.2,Cash,Returned,2,No
+334,Neha,Mehta,neha.mehta334@example.com,37,Delhi,North,2026-04-07,2026-04-08,Electronics,SKU-8525,1,458,0.05,458,435.1,Cash,Shipped,5,Yes
+335,Priya,Roy,priya.roy335@example.com,22,Pune,South,2026-04-02,2026-04-05,Books,SKU-6252,5,446,0.05,2230,2118.5,Card,Returned,5,No
+336,Vikram,Roy,vikram.roy336@example.com,28,Pune,West,2026-05-05,2026-05-09,Grocery,SKU-6186,5,288,0.0,1440,1440.0,Card,Pending,2,No
+337,John,Mehta,john.mehta337@example.com,53,Delhi,North,2026-07-09,2026-07-15,Furniture,SKU-1693,4,19,0.0,76,76.0,Card,Delivered,3,Yes
+338,Aarav,Mehta,aarav.mehta338@example.com,58,Mumbai,South,2026-06-22,2026-06-25,Clothing,SKU-2462,16,378,0.15,6048,5140.8,Cash,Shipped,3,Yes
+339,Maria,Garcia,maria.garcia339@example.com,35,Mumbai,South,2026-05-07,2026-05-09,Clothing,SKU-9563,15,187,0.0,2805,2805.0,Cash,Delivered,1,No
+340,Ananya,Das,ananya.das340@example.com,31,Pune,South,2026-03-05,2026-03-13,Furniture,SKU-4226,10,406,0.1,4060,3654.0,Card,Returned,1,No
+341,Rohan,Roy,rohan.roy341@example.com,59,Chennai,West,2026-05-12,2026-05-19,Electronics,SKU-2779,8,483,0.1,3864,3477.6,Cash,Returned,4,No
+342,Ananya,Roy,ananya.roy342@example.com,61,Delhi,North,2026-06-16,2026-06-23,Clothing,SKU-6274,11,86,0.1,946,851.4,Card,Shipped,2,No
+343,Maria,Smith,maria.smith343@example.com,29,Pune,West,2026-08-23,2026-09-01,Furniture,SKU-5556,19,32,0.0,608,608.0,Cash,Shipped,3,Yes
+344,Neha,Khan,neha.khan344@example.com,47,Delhi,West,2026-03-04,2026-03-07,Grocery,SKU-9704,11,170,0.05,1870,1776.5,Card,Returned,1,No
+345,Rohan,Garcia,rohan.garcia345@example.com,30,Mumbai,South,2026-11-05,2026-11-09,Books,SKU-8749,12,326,0.15,3912,3325.2,Net banking,Pending,3,Yes
+346,Chen,Das,chen.das346@example.com,46,Delhi,South,2026-09-25,2026-10-05,Clothing,SKU-2627,9,22,0.15,198,168.3,Net banking,Delivered,4,No
+347,Aarav,Wang,aarav.wang347@example.com,42,Pune,East,2026-04-24,2026-04-30,Clothing,SKU-4957,3,490,0.0,1470,1470.0,Net banking,Shipped,2,No
+348,Sara,Sharma,sara.sharma348@example.com,42,Delhi,North,2026-10-18,2026-10-22,Books,SKU-1861,8,106,0.05,848,805.6,Cash,Pending,3,No
+349,Ananya,Smith,ananya.smith349@example.com,29,Bengaluru,East,2026-08-28,2026-08-30,Books,SKU-9445,13,46,0.05,598,568.1,Net banking,Returned,3,Yes
+350,Maria,Wang,maria.wang350@example.com,44,Pune,South,2026-09-28,2026-10-04,Books,SKU-6429,5,144,0.0,720,720.0,Net banking,Delivered,2,Yes
+351,Priya,Khan,priya.khan351@example.com,32,Pune,East,2026-10-17,2026-10-23,Electronics,SKU-3990,9,196,0.05,1764,1675.8,Net banking,Pending,3,No
+352,Vikram,Das,vikram.das352@example.com,27,Chennai,East,2026-01-28,2026-02-02,Furniture,SKU-7996,9,244,0.0,2196,2196.0,UPI,Shipped,3,Yes
+353,John,Garcia,john.garcia353@example.com,59,Pune,North,2026-05-30,2026-06-06,Furniture,SKU-4275,17,444,0.1,7548,6793.2,Net banking,Delivered,5,No
+354,Sara,Das,sara.das354@example.com,36,Pune,North,2026-06-15,2026-06-19,Electronics,SKU-8230,3,26,0.0,78,78.0,UPI,Delivered,4,Yes
+355,Aarav,Iyer,aarav.iyer355@example.com,51,Bengaluru,North,2026-08-12,2026-08-22,Clothing,SKU-9916,16,74,0.15,1184,1006.4,Card,Delivered,5,No
+356,Aarav,Khan,aarav.khan356@example.com,45,Mumbai,South,2026-01-12,2026-01-18,Books,SKU-2189,18,351,0.05,6318,6002.1,Net banking,Pending,3,Yes
+357,John,Wang,john.wang357@example.com,62,Mumbai,East,2026-01-03,2026-01-07,Grocery,SKU-7192,3,204,0.1,612,550.8,Card,Returned,1,Yes
+358,Ananya,Patel,ananya.patel358@example.com,40,Chennai,North,2026-10-11,2026-10-14,Books,SKU-8949,14,450,0.15,6300,5355.0,Cash,Shipped,5,Yes
+359,Ananya,Mehta,ananya.mehta359@example.com,61,Chennai,West,2026-09-12,2026-09-15,Furniture,SKU-6180,18,411,0.0,7398,7398.0,Net banking,Returned,3,No
+360,Sara,Smith,sara.smith360@example.com,34,Chennai,South,2026-01-12,2026-01-16,Grocery,SKU-6692,13,494,0.0,6422,6422.0,Net banking,Delivered,1,Yes
+361,Ananya,Smith,ananya.smith361@example.com,31,Chennai,North,2026-09-28,2026-10-07,Furniture,SKU-2007,8,381,0.05,3048,2895.6,Cash,Pending,5,No
+362,Neha,Garcia,neha.garcia362@example.com,60,Chennai,West,2026-01-01,2026-01-04,Furniture,SKU-7244,12,403,0.05,4836,4594.2,Card,Shipped,1,No
+363,Neha,Khan,neha.khan363@example.com,47,Chennai,South,2026-05-05,2026-05-12,Grocery,SKU-7217,14,347,0.05,4858,4615.1,Card,Shipped,5,Yes
+364,Ananya,Patel,ananya.patel364@example.com,46,Chennai,East,2026-10-08,2026-10-11,Grocery,SKU-3762,2,159,0.05,318,302.1,UPI,Shipped,4,Yes
+365,Maria,Iyer,maria.iyer365@example.com,36,Chennai,North,2026-08-15,2026-08-19,Furniture,SKU-5404,10,146,0.1,1460,1314.0,UPI,Returned,3,Yes
+366,Neha,Wang,neha.wang366@example.com,53,Chennai,East,2026-08-23,2026-08-24,Furniture,SKU-4647,14,422,0.05,5908,5612.6,UPI,Returned,1,Yes
+367,John,Garcia,john.garcia367@example.com,33,Mumbai,West,2026-02-18,2026-02-22,Grocery,SKU-4457,17,205,0.15,3485,2962.25,Net banking,Returned,3,Yes
+368,John,Mehta,john.mehta368@example.com,32,Pune,South,2026-06-10,2026-06-14,Electronics,SKU-4718,17,417,0.1,7089,6380.1,Card,Pending,4,Yes
+369,Maria,Mehta,maria.mehta369@example.com,46,Pune,West,2026-06-26,2026-06-30,Electronics,SKU-5676,2,489,0.15,978,831.3,UPI,Shipped,2,No
+370,Chen,Mehta,chen.mehta370@example.com,64,Bengaluru,East,2026-08-06,2026-08-12,Clothing,SKU-4724,20,307,0.15,6140,5219.0,Net banking,Returned,3,Yes
+371,Sara,Khan,sara.khan371@example.com,43,Delhi,West,2026-05-07,2026-05-14,Clothing,SKU-1206,4,347,0.05,1388,1318.6,Net banking,Pending,2,No
+372,Priya,Khan,priya.khan372@example.com,53,Chennai,North,2026-11-11,2026-11-19,Furniture,SKU-2844,13,117,0.15,1521,1292.85,UPI,Returned,1,No
+373,Chen,Roy,chen.roy373@example.com,26,Delhi,North,2026-10-06,2026-10-12,Electronics,SKU-8529,8,249,0.15,1992,1693.2,UPI,Returned,4,Yes
+374,Ananya,Roy,ananya.roy374@example.com,38,Delhi,West,2026-09-03,2026-09-12,Grocery,SKU-7836,2,184,0.05,368,349.6,Card,Shipped,2,Yes
+375,Vikram,Garcia,vikram.garcia375@example.com,39,Chennai,South,2026-07-12,2026-07-17,Furniture,SKU-3797,3,104,0.0,312,312.0,Cash,Shipped,3,No
+376,Sara,Khan,sara.khan376@example.com,59,Pune,East,2026-04-16,2026-04-22,Books,SKU-1723,17,109,0.0,1853,1853.0,Net banking,Delivered,2,No
+377,Rohan,Smith,rohan.smith377@example.com,50,Bengaluru,East,2026-09-04,2026-09-10,Grocery,SKU-9444,10,102,0.0,1020,1020.0,UPI,Shipped,2,No
+378,Priya,Khan,priya.khan378@example.com,50,Bengaluru,West,2026-10-01,2026-10-02,Books,SKU-8993,9,494,0.1,4446,4001.4,UPI,Delivered,4,No
+379,Rohan,Mehta,rohan.mehta379@example.com,58,Pune,North,2026-04-08,2026-04-12,Books,SKU-6571,18,362,0.15,6516,5538.6,Cash,Returned,3,Yes
+380,Aarav,Das,aarav.das380@example.com,44,Pune,South,2026-01-28,2026-02-07,Electronics,SKU-1569,11,90,0.05,990,940.5,Card,Returned,4,No
+381,John,Khan,john.khan381@example.com,39,Bengaluru,South,2026-05-05,2026-05-06,Electronics,SKU-4367,13,100,0.0,1300,1300.0,Net banking,Pending,4,No
+382,Vikram,Patel,vikram.patel382@example.com,40,Chennai,East,2026-06-10,2026-06-11,Clothing,SKU-4222,15,81,0.1,1215,1093.5,Cash,Returned,5,Yes
+383,Aarav,Smith,aarav.smith383@example.com,43,Bengaluru,North,2026-08-07,2026-08-10,Grocery,SKU-6002,15,66,0.0,990,990.0,Cash,Pending,4,Yes
+384,Aarav,Wang,aarav.wang384@example.com,31,Chennai,West,2026-09-03,2026-09-12,Books,SKU-2793,11,93,0.05,1023,971.85,Cash,Delivered,5,No
+385,Rohan,Roy,rohan.roy385@example.com,22,Chennai,West,2026-02-02,2026-02-12,Grocery,SKU-9823,14,261,0.05,3654,3471.3,UPI,Shipped,1,No
+386,John,Roy,john.roy386@example.com,42,Chennai,East,2026-10-10,2026-10-20,Electronics,SKU-3950,15,141,0.1,2115,1903.5,Net banking,Shipped,4,No
+387,Vikram,Khan,vikram.khan387@example.com,53,Mumbai,East,2026-05-30,2026-06-07,Books,SKU-3680,3,325,0.1,975,877.5,Card,Shipped,1,No
+388,Vikram,Patel,vikram.patel388@example.com,62,Delhi,South,2026-10-31,2026-11-07,Grocery,SKU-6143,18,318,0.05,5724,5437.8,UPI,Returned,2,Yes
+389,Ananya,Sharma,ananya.sharma389@example.com,48,Delhi,South,2026-07-05,2026-07-06,Books,SKU-1518,1,49,0.15,49,41.65,UPI,Delivered,4,Yes
+390,Neha,Smith,neha.smith390@example.com,54,Mumbai,East,2026-07-14,2026-07-22,Electronics,SKU-8662,18,441,0.05,7938,7541.1,UPI,Returned,5,Yes
+391,John,Roy,john.roy391@example.com,53,Bengaluru,South,2026-06-26,2026-07-03,Books,SKU-7622,19,202,0.0,3838,3838.0,Cash,Delivered,1,No
+392,Sara,Garcia,sara.garcia392@example.com,42,Delhi,South,2026-03-16,2026-03-24,Books,SKU-6137,19,482,0.05,9158,8700.1,Card,Pending,3,No
+393,Priya,Garcia,priya.garcia393@example.com,24,Bengaluru,East,2026-03-14,2026-03-20,Electronics,SKU-2297,5,376,0.0,1880,1880.0,UPI,Shipped,2,No
+394,Ananya,Iyer,ananya.iyer394@example.com,29,Bengaluru,South,2026-07-10,2026-07-18,Electronics,SKU-3920,15,111,0.15,1665,1415.25,Card,Delivered,2,No
+395,Vikram,Das,vikram.das395@example.com,54,Chennai,West,2026-11-05,2026-11-10,Books,SKU-8225,7,39,0.0,273,273.0,Net banking,Delivered,5,No
+396,Priya,Mehta,priya.mehta396@example.com,28,Delhi,South,2026-05-02,2026-05-09,Books,SKU-3110,8,409,0.0,3272,3272.0,UPI,Shipped,4,Yes
+397,Priya,Garcia,priya.garcia397@example.com,51,Pune,North,2026-11-05,2026-11-09,Grocery,SKU-5651,15,193,0.0,2895,2895.0,UPI,Returned,1,No
+398,Priya,Mehta,priya.mehta398@example.com,61,Mumbai,East,2026-10-06,2026-10-08,Furniture,SKU-9192,17,164,0.05,2788,2648.6,UPI,Shipped,1,Yes
+399,Aarav,Patel,aarav.patel399@example.com,64,Chennai,North,2026-01-25,2026-02-02,Books,SKU-1289,18,194,0.15,3492,2968.2,Cash,Pending,4,Yes
+400,Neha,Patel,neha.patel400@example.com,46,Delhi,South,2026-10-23,2026-10-26,Books,SKU-3010,6,100,0.0,600,600.0,Cash,Returned,5,Yes
+401,Sara,Das,sara.das401@example.com,40,Mumbai,North,2026-02-19,2026-03-01,Clothing,SKU-9805,6,266,0.1,1596,1436.4,Net banking,Pending,4,No
+402,Chen,Wang,chen.wang402@example.com,58,Bengaluru,North,2026-06-05,2026-06-10,Electronics,SKU-7492,18,246,0.05,4428,4206.6,UPI,Returned,5,No
+403,Vikram,Patel,vikram.patel403@example.com,36,Pune,North,2026-04-24,2026-05-01,Furniture,SKU-5158,19,158,0.15,3002,2551.7,Card,Pending,2,No
+404,Priya,Mehta,priya.mehta404@example.com,52,Bengaluru,West,2026-05-04,2026-05-11,Electronics,SKU-9353,13,63,0.05,819,778.05,Net banking,Delivered,4,Yes
+405,John,Roy,john.roy405@example.com,60,Delhi,South,2026-11-12,2026-11-19,Electronics,SKU-1293,19,358,0.1,6802,6121.8,Card,Returned,1,No
+406,Chen,Wang,chen.wang406@example.com,34,Pune,South,2026-12-07,2026-12-11,Books,SKU-6439,11,421,0.05,4631,4399.45,Net banking,Pending,3,Yes
+407,Vikram,Patel,vikram.patel407@example.com,60,Pune,South,2026-09-28,2026-09-30,Books,SKU-2966,20,321,0.0,6420,6420.0,Net banking,Shipped,1,No
+408,Chen,Garcia,chen.garcia408@example.com,35,Mumbai,North,2026-08-19,2026-08-27,Clothing,SKU-9425,19,124,0.0,2356,2356.0,Cash,Delivered,3,No
+409,Ananya,Garcia,ananya.garcia409@example.com,51,Bengaluru,West,2026-02-04,2026-02-13,Grocery,SKU-2112,5,266,0.15,1330,1130.5,Card,Returned,1,No
+410,John,Sharma,john.sharma410@example.com,46,Pune,West,2026-02-08,2026-02-11,Books,SKU-1695,3,288,0.1,864,777.6,Cash,Returned,4,No
+411,Maria,Sharma,maria.sharma411@example.com,52,Pune,South,2026-02-07,2026-02-09,Books,SKU-4217,8,285,0.05,2280,2166.0,Net banking,Returned,4,Yes
+412,Vikram,Sharma,vikram.sharma412@example.com,59,Delhi,South,2026-03-08,2026-03-17,Books,SKU-5650,2,259,0.15,518,440.3,Card,Delivered,4,Yes
+413,Maria,Iyer,maria.iyer413@example.com,39,Mumbai,East,2026-10-27,2026-11-01,Electronics,SKU-8988,10,30,0.1,300,270.0,Card,Shipped,5,No
+414,Maria,Mehta,maria.mehta414@example.com,23,Bengaluru,North,2026-08-04,2026-08-10,Furniture,SKU-6608,15,410,0.0,6150,6150.0,UPI,Shipped,2,Yes
+415,Aarav,Patel,aarav.patel415@example.com,58,Chennai,West,2026-09-10,2026-09-11,Books,SKU-9912,5,167,0.1,835,751.5,Net banking,Shipped,5,Yes
+416,Chen,Patel,chen.patel416@example.com,56,Mumbai,East,2026-04-25,2026-05-02,Books,SKU-4579,14,293,0.15,4102,3486.7,UPI,Returned,2,Yes
+417,Sara,Patel,sara.patel417@example.com,52,Chennai,South,2026-08-30,2026-09-09,Clothing,SKU-4930,10,99,0.1,990,891.0,Cash,Delivered,5,No
+418,Ananya,Roy,ananya.roy418@example.com,61,Delhi,North,2026-03-24,2026-04-01,Clothing,SKU-3113,18,122,0.1,2196,1976.4,UPI,Pending,1,No
+419,Maria,Wang,maria.wang419@example.com,62,Bengaluru,East,2026-09-13,2026-09-18,Furniture,SKU-6860,2,98,0.15,196,166.6,Cash,Delivered,4,Yes
+420,Neha,Patel,neha.patel420@example.com,64,Chennai,East,2026-07-07,2026-07-08,Grocery,SKU-6801,12,134,0.0,1608,1608.0,Card,Returned,1,Yes
+421,Aarav,Roy,aarav.roy421@example.com,44,Mumbai,South,2026-04-21,2026-04-28,Furniture,SKU-8173,6,246,0.0,1476,1476.0,Card,Pending,4,Yes
+422,Neha,Iyer,neha.iyer422@example.com,61,Pune,South,2026-02-09,2026-02-12,Furniture,SKU-5704,4,341,0.05,1364,1295.8,Card,Delivered,5,Yes
+423,Aarav,Roy,aarav.roy423@example.com,60,Pune,East,2026-04-09,2026-04-12,Clothing,SKU-7092,7,16,0.15,112,95.2,Net banking,Delivered,5,Yes
+424,Neha,Sharma,neha.sharma424@example.com,22,Chennai,East,2026-03-26,2026-04-03,Furniture,SKU-2351,14,238,0.05,3332,3165.4,Card,Shipped,5,Yes
+425,Ananya,Khan,ananya.khan425@example.com,53,Delhi,West,2026-10-20,2026-10-21,Electronics,SKU-3855,18,194,0.0,3492,3492.0,Net banking,Shipped,4,Yes
+426,Ananya,Sharma,ananya.sharma426@example.com,55,Delhi,East,2026-08-09,2026-08-15,Grocery,SKU-9806,12,96,0.05,1152,1094.4,UPI,Pending,5,Yes
+427,Priya,Das,priya.das427@example.com,32,Delhi,West,2026-10-12,2026-10-18,Grocery,SKU-5659,2,178,0.1,356,320.4,Card,Shipped,1,No
+428,Maria,Sharma,maria.sharma428@example.com,61,Pune,West,2026-08-14,2026-08-23,Grocery,SKU-4316,7,214,0.0,1498,1498.0,Net banking,Delivered,2,Yes
+429,Vikram,Roy,vikram.roy429@example.com,45,Mumbai,South,2026-12-07,2026-12-16,Clothing,SKU-5488,9,13,0.0,117,117.0,UPI,Returned,5,Yes
+430,Maria,Sharma,maria.sharma430@example.com,24,Mumbai,East,2026-07-25,2026-07-31,Furniture,SKU-4217,13,271,0.15,3523,2994.55,Net banking,Returned,4,Yes
+431,Chen,Khan,chen.khan431@example.com,36,Delhi,East,2026-08-08,2026-08-18,Clothing,SKU-7136,4,174,0.1,696,626.4,Card,Pending,4,No
+432,Maria,Wang,maria.wang432@example.com,59,Pune,West,2026-09-22,2026-09-23,Electronics,SKU-2383,8,60,0.05,480,456.0,Net banking,Returned,3,Yes
+433,Maria,Roy,maria.roy433@example.com,53,Mumbai,North,2026-10-04,2026-10-08,Books,SKU-7313,12,314,0.15,3768,3202.8,Cash,Pending,1,Yes
+434,John,Patel,john.patel434@example.com,32,Bengaluru,North,2026-04-03,2026-04-07,Electronics,SKU-7853,2,118,0.1,236,212.4,Cash,Shipped,2,Yes
+435,Sara,Smith,sara.smith435@example.com,63,Pune,South,2026-06-21,2026-06-26,Grocery,SKU-1641,18,107,0.0,1926,1926.0,UPI,Shipped,3,Yes
+436,Ananya,Garcia,ananya.garcia436@example.com,21,Chennai,East,2026-04-02,2026-04-09,Grocery,SKU-7323,4,177,0.1,708,637.2,Net banking,Delivered,3,No
+437,Rohan,Mehta,rohan.mehta437@example.com,50,Delhi,West,2026-03-23,2026-03-31,Electronics,SKU-8246,9,320,0.15,2880,2448.0,Card,Shipped,3,No
+438,John,Mehta,john.mehta438@example.com,65,Delhi,South,2026-11-29,2026-12-08,Electronics,SKU-8063,10,112,0.1,1120,1008.0,UPI,Pending,5,Yes
+439,Rohan,Roy,rohan.roy439@example.com,49,Bengaluru,North,2026-01-27,2026-01-28,Grocery,SKU-5027,3,413,0.1,1239,1115.1,Card,Pending,1,Yes
+440,Rohan,Khan,rohan.khan440@example.com,60,Chennai,North,2026-09-16,2026-09-23,Books,SKU-1981,7,471,0.0,3297,3297.0,UPI,Shipped,1,No
+441,John,Iyer,john.iyer441@example.com,43,Mumbai,West,2026-06-06,2026-06-12,Books,SKU-8172,2,473,0.15,946,804.1,Net banking,Returned,3,Yes
+442,John,Sharma,john.sharma442@example.com,24,Mumbai,West,2026-10-19,2026-10-22,Books,SKU-4219,17,178,0.1,3026,2723.4,Net banking,Returned,2,Yes
+443,Chen,Sharma,chen.sharma443@example.com,50,Chennai,North,2026-07-30,2026-08-03,Electronics,SKU-7496,20,443,0.05,8860,8417.0,Card,Returned,1,Yes
+444,Ananya,Garcia,ananya.garcia444@example.com,45,Bengaluru,North,2026-12-02,2026-12-12,Electronics,SKU-4309,11,116,0.0,1276,1276.0,Cash,Pending,1,No
+445,Sara,Mehta,sara.mehta445@example.com,53,Chennai,South,2026-03-28,2026-03-29,Grocery,SKU-1011,14,160,0.05,2240,2128.0,Net banking,Shipped,2,No
+446,Priya,Sharma,priya.sharma446@example.com,50,Delhi,West,2026-09-22,2026-09-26,Clothing,SKU-6190,14,91,0.1,1274,1146.6,Card,Delivered,5,Yes
+447,Maria,Sharma,maria.sharma447@example.com,24,Mumbai,West,2026-10-14,2026-10-19,Electronics,SKU-6369,18,206,0.1,3708,3337.2,Net banking,Shipped,3,No
+448,Aarav,Iyer,aarav.iyer448@example.com,28,Mumbai,West,2026-10-31,2026-11-07,Grocery,SKU-2404,10,282,0.0,2820,2820.0,Net banking,Pending,5,Yes
+449,Sara,Wang,sara.wang449@example.com,50,Pune,South,2026-05-31,2026-06-04,Grocery,SKU-9807,16,377,0.15,6032,5127.2,UPI,Shipped,1,No
+450,Aarav,Wang,aarav.wang450@example.com,39,Chennai,East,2026-04-17,2026-04-20,Electronics,SKU-4020,15,351,0.05,5265,5001.75,Card,Shipped,2,No
+451,Rohan,Khan,rohan.khan451@example.com,63,Delhi,South,2026-06-23,2026-06-30,Clothing,SKU-1187,14,424,0.1,5936,5342.4,UPI,Shipped,3,Yes
+452,Priya,Khan,priya.khan452@example.com,58,Mumbai,North,2026-08-07,2026-08-10,Grocery,SKU-1310,20,356,0.0,7120,7120.0,Net banking,Returned,2,No
+453,John,Khan,john.khan453@example.com,53,Bengaluru,North,2026-03-04,2026-03-09,Grocery,SKU-2014,19,263,0.1,4997,4497.3,Cash,Delivered,1,No
+454,Neha,Patel,neha.patel454@example.com,24,Chennai,East,2026-01-18,2026-01-24,Clothing,SKU-5016,17,240,0.1,4080,3672.0,Cash,Returned,3,Yes
+455,Ananya,Garcia,ananya.garcia455@example.com,47,Pune,West,2026-11-11,2026-11-15,Books,SKU-9410,13,250,0.05,3250,3087.5,Card,Returned,4,Yes
+456,Ananya,Roy,ananya.roy456@example.com,43,Bengaluru,North,2026-08-22,2026-08-27,Furniture,SKU-6237,5,29,0.05,145,137.75,Cash,Delivered,3,No
+457,Maria,Mehta,maria.mehta457@example.com,38,Pune,South,2026-01-07,2026-01-11,Grocery,SKU-7085,11,410,0.0,4510,4510.0,Net banking,Delivered,2,Yes
+458,Ananya,Patel,ananya.patel458@example.com,61,Delhi,North,2026-04-09,2026-04-16,Clothing,SKU-3361,7,445,0.0,3115,3115.0,Card,Returned,5,Yes
+459,Aarav,Roy,aarav.roy459@example.com,33,Bengaluru,North,2026-01-19,2026-01-26,Grocery,SKU-4554,2,374,0.0,748,748.0,Cash,Returned,3,Yes
+460,Sara,Mehta,sara.mehta460@example.com,35,Mumbai,West,2026-04-27,2026-04-30,Clothing,SKU-5653,10,152,0.1,1520,1368.0,Cash,Pending,1,Yes
+461,Priya,Garcia,priya.garcia461@example.com,36,Bengaluru,East,2026-10-04,2026-10-11,Grocery,SKU-9935,11,433,0.1,4763,4286.7,Cash,Shipped,2,Yes
+462,Sara,Iyer,sara.iyer462@example.com,48,Bengaluru,East,2026-08-11,2026-08-16,Books,SKU-8328,8,367,0.1,2936,2642.4,Card,Returned,5,No
+463,Aarav,Roy,aarav.roy463@example.com,25,Mumbai,South,2026-11-26,2026-12-02,Books,SKU-7004,4,162,0.05,648,615.6,Cash,Shipped,3,Yes
+464,Rohan,Wang,rohan.wang464@example.com,23,Mumbai,North,2026-06-30,2026-07-03,Books,SKU-8452,11,290,0.05,3190,3030.5,Card,Returned,1,Yes
+465,Priya,Mehta,priya.mehta465@example.com,60,Delhi,South,2026-05-05,2026-05-08,Grocery,SKU-7649,1,332,0.15,332,282.2,UPI,Shipped,2,No
+466,Aarav,Smith,aarav.smith466@example.com,26,Mumbai,West,2026-08-20,2026-08-23,Books,SKU-5355,1,387,0.15,387,328.95,Card,Delivered,5,Yes
+467,Rohan,Khan,rohan.khan467@example.com,28,Chennai,East,2026-09-27,2026-09-30,Electronics,SKU-2755,20,378,0.1,7560,6804.0,Net banking,Shipped,3,Yes
+468,Chen,Patel,chen.patel468@example.com,42,Chennai,West,2026-04-27,2026-05-03,Grocery,SKU-1184,11,77,0.05,847,804.65,Card,Pending,5,Yes
+469,Aarav,Das,aarav.das469@example.com,31,Mumbai,West,2026-10-14,2026-10-23,Furniture,SKU-6941,12,468,0.1,5616,5054.4,Cash,Returned,4,No
+470,Neha,Garcia,neha.garcia470@example.com,35,Bengaluru,South,2026-02-20,2026-02-21,Grocery,SKU-1977,4,357,0.0,1428,1428.0,Cash,Shipped,5,No
+471,John,Sharma,john.sharma471@example.com,58,Bengaluru,North,2026-12-05,2026-12-07,Clothing,SKU-3941,2,231,0.1,462,415.8,Cash,Returned,4,Yes
+472,Rohan,Garcia,rohan.garcia472@example.com,53,Delhi,South,2026-01-14,2026-01-17,Electronics,SKU-1430,16,468,0.05,7488,7113.6,Card,Shipped,4,No
+473,Aarav,Garcia,aarav.garcia473@example.com,49,Mumbai,North,2026-05-02,2026-05-06,Furniture,SKU-4565,9,431,0.15,3879,3297.15,Card,Shipped,4,No
+474,Maria,Smith,maria.smith474@example.com,26,Pune,East,2026-08-04,2026-08-10,Electronics,SKU-9474,6,355,0.05,2130,2023.5,Net banking,Delivered,2,No
+475,Neha,Smith,neha.smith475@example.com,41,Bengaluru,West,2026-08-06,2026-08-14,Electronics,SKU-1583,1,106,0.05,106,100.7,UPI,Pending,1,No
+476,Vikram,Khan,vikram.khan476@example.com,57,Delhi,West,2026-06-09,2026-06-15,Grocery,SKU-2362,2,169,0.0,338,338.0,Cash,Delivered,4,No
+477,Rohan,Khan,rohan.khan477@example.com,34,Bengaluru,North,2026-04-12,2026-04-22,Books,SKU-7721,19,10,0.0,190,190.0,Net banking,Pending,4,No
+478,Vikram,Das,vikram.das478@example.com,55,Bengaluru,North,2026-03-13,2026-03-21,Clothing,SKU-7496,12,437,0.05,5244,4981.8,UPI,Delivered,1,No
+479,Aarav,Garcia,aarav.garcia479@example.com,53,Mumbai,West,2026-04-04,2026-04-13,Furniture,SKU-9533,5,307,0.05,1535,1458.25,Net banking,Pending,5,No
+480,Rohan,Garcia,rohan.garcia480@example.com,58,Bengaluru,North,2026-04-30,2026-05-05,Clothing,SKU-9210,19,487,0.1,9253,8327.7,Cash,Shipped,2,No
+481,Aarav,Mehta,aarav.mehta481@example.com,61,Mumbai,West,2026-01-27,2026-01-30,Books,SKU-8570,4,379,0.0,1516,1516.0,Net banking,Shipped,1,No
+482,Rohan,Sharma,rohan.sharma482@example.com,30,Chennai,South,2026-01-23,2026-01-27,Furniture,SKU-4500,10,492,0.15,4920,4182.0,UPI,Delivered,4,Yes
+483,John,Roy,john.roy483@example.com,41,Bengaluru,East,2026-03-19,2026-03-20,Clothing,SKU-8426,12,194,0.1,2328,2095.2,UPI,Delivered,1,Yes
+484,Maria,Patel,maria.patel484@example.com,28,Bengaluru,West,2026-11-08,2026-11-09,Books,SKU-4547,7,209,0.15,1463,1243.55,Card,Delivered,3,No
+485,Priya,Smith,priya.smith485@example.com,59,Bengaluru,South,2026-02-01,2026-02-05,Electronics,SKU-3630,12,475,0.15,5700,4845.0,Net banking,Delivered,5,No
+486,Priya,Das,priya.das486@example.com,63,Pune,North,2026-11-30,2026-12-01,Grocery,SKU-1140,2,280,0.05,560,532.0,UPI,Shipped,1,Yes
+487,Chen,Roy,chen.roy487@example.com,52,Bengaluru,East,2026-02-25,2026-02-28,Furniture,SKU-5001,8,315,0.15,2520,2142.0,Card,Shipped,2,No
+488,Priya,Patel,priya.patel488@example.com,37,Bengaluru,South,2026-08-19,2026-08-22,Furniture,SKU-4916,7,76,0.0,532,532.0,Net banking,Delivered,3,Yes
+489,Aarav,Das,aarav.das489@example.com,58,Pune,West,2026-10-13,2026-10-17,Grocery,SKU-2842,2,152,0.0,304,304.0,Cash,Pending,5,No
+490,Rohan,Roy,rohan.roy490@example.com,53,Bengaluru,West,2026-09-07,2026-09-09,Electronics,SKU-2065,10,447,0.1,4470,4023.0,Card,Pending,5,No
+491,John,Smith,john.smith491@example.com,56,Chennai,West,2026-03-17,2026-03-26,Books,SKU-4684,11,305,0.0,3355,3355.0,Cash,Returned,3,No
+492,Rohan,Sharma,rohan.sharma492@example.com,28,Pune,East,2026-08-13,2026-08-18,Electronics,SKU-6148,4,485,0.0,1940,1940.0,Net banking,Delivered,2,No
+493,Chen,Patel,chen.patel493@example.com,27,Mumbai,South,2026-06-14,2026-06-22,Furniture,SKU-8961,16,185,0.0,2960,2960.0,Cash,Delivered,2,Yes
+494,Aarav,Garcia,aarav.garcia494@example.com,30,Mumbai,South,2026-07-01,2026-07-02,Furniture,SKU-6856,11,166,0.05,1826,1734.7,Net banking,Pending,2,Yes
+495,Ananya,Garcia,ananya.garcia495@example.com,50,Delhi,East,2026-05-03,2026-05-13,Clothing,SKU-3636,17,104,0.05,1768,1679.6,Cash,Pending,2,Yes
+496,Rohan,Mehta,rohan.mehta496@example.com,48,Mumbai,East,2026-01-14,2026-01-22,Furniture,SKU-8011,2,82,0.05,164,155.8,UPI,Shipped,5,No
+497,Rohan,Patel,rohan.patel497@example.com,54,Bengaluru,South,2026-01-25,2026-02-04,Books,SKU-1849,9,200,0.1,1800,1620.0,Net banking,Returned,5,Yes
+498,Aarav,Sharma,aarav.sharma498@example.com,44,Delhi,West,2026-04-21,2026-04-22,Electronics,SKU-4630,2,18,0.0,36,36.0,Cash,Shipped,5,Yes
+499,Ananya,Roy,ananya.roy499@example.com,57,Mumbai,East,2026-03-11,2026-03-14,Grocery,SKU-8612,7,200,0.05,1400,1330.0,Net banking,Delivered,5,No
+500,Priya,Sharma,priya.sharma500@example.com,47,Delhi,North,2026-06-27,2026-06-29,Books,SKU-6331,15,173,0.1,2595,2335.5,UPI,Delivered,4,Yes
